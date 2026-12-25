@@ -1,0 +1,41 @@
+{
+  "id": "./index.html",
+  "name": "OII Quest • Olimpiadi di Informatica",
+  "short_name": "OII Quest",
+  "description": "Allenamento giornaliero gamificato stile Duolingo per la Selezione Scolastica delle Olimpiadi Italiane di Informatica.",
+  "lang": "it-IT",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "fullscreen"
+  ],
+  "orientation": "any",
+  "background_color": "#131F24",
+  "theme_color": "#131F24",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

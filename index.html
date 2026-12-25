@@ -1,0 +1,2081 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>OII Quest • Olimpiadi di Informatica</title>
+  <meta name="description" content="Allenamento giornaliero stile Duolingo per la Selezione Scolastica delle Olimpiadi Italiane di Informatica.">
+  <meta name="theme-color" content="#131F24">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="OII Quest">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="shortcut icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFVUlEQVR4nO3dMW5UOxSHcQfRUIeCLhJKC4tAYgUULIKCkjVQUrAIClaAlEWQNqKmSE8XUVwxGjzz9/W1fY7tm+/X8Z54k2d/OddzZ5K5uLy6DsA5T3p/ARgXcUAiDkjEAYk4IBEHpKe9Hvjt91+9Hno6P9697PK4F573OQiinmcoHnHQhAWHSgzjoAkfdpWYxEEW/iwSaf9shTK6sFj2lpODLEbQcIQ0mxyUMYiGG9FgcpDFmOpHSO3koIxh1W9NVRyUMbjKDSqPgzKmULNNhXFQxkSKN6skDsqYTtmWbY6DMiZVsHHb4qCMqW3dPt7sA2lDHIyNHdi0iblxUMZu5G8llxVIWXEwNnYmc0PXX3jzL6PX+2n7GnCdu737PPI4gzh2vAKDjOqVyeHwVZKF0n3xe04Oskhb1qfjFOkTB1nk65hI6tmK0RdEGQWMFi29xd73OSijmP/SucZBGZWcF1DG0fyaQhlNNF/GxEY7TQ7KaMhtMT3ioIzmfJbUPA7KMOKwsOfjGOT2LXyo7badHIwNU9bLy/s5IBnGwdhwYLrITA5IVnEwNtzYLTWTAxJxQCIOSCZxcOBwZrTgTA5IxAFplB9N6O7+293xH5+/56PvmBzQiAMScUAiDki7OpDWHCprTqB7PcwyOSARByTigEQckHZ1II2kz4nRv02r+bvzYnJAIg5IxAGJOCDt+UAaqTlFPpITaITJAYk4IBEHJOKAtKsD6W5eKx8EkwMScUAiDkjEAYk4IBEHJOKARByQiAMScUAiDkjEAYk4IBEHpD28ZP/sy8+z//zPx9eV/2X1WRPp3953/+n8G06ff57sHQVMDkjEAYk4IBEHpCkPpOoE2orRR9xFB9Xxz6dMDkjEAWnKy4pSf2MjLfPDCaLrhbrtMT4mB6Q5Jof1CTT0+Jzl8c+nTA5IxAFpjsuKYn0CDS0+IWve8ymTA9LckyM6qBYMEodz6ESjIsLkgEQckOa4rETXC4fbHg4fjTvgjY0IkwPSHJMjU/751PQcOu8JNMLkgEQckKa8rNidT03PoeOfQCNMDkjEAYk4IBEHpCkPpJGC19s4eOZgckAiDkjEAYk4IBEHJOKARByQiAMScUAiDkgmcfj/UPIjZ7TgTA5IxAGJOCBZxcGxw43dUjM5IBnGwfBwYLrI5+O4vXmwe0iMRm237WWF4WHKenk5c0Ayj4PhYcRhYWUcDY8d9NFcwyVNbLTTZYU+GnJbTL8zB3004bmM5+P4/fU6GDyhpY9KzRdw2eJlu095P1uhj2L+S9fhqSx9FOiyaCs/K3t78/DqTfuAlv9Vh9/YtwN2WaweGy4ur+RP/b74cBdCsIjjGIko1tMifeAIOT9lbzQ8DpgipxwuIjnPNrJ+BYN1H+H/5XicoXieKjKfh6YuK+HflSXYX1zg6RBH4poS8p+t8CL+buRv5YZ5QB87sGkTV+JIjx1MbXVzt50kGB5T27p963FEfdHHpKKNy7kmZE0O+phdQRmh+LUV+phI8WblxnHaGn1M4XSb8p9kbJgc9DGdmjJC/Uv29DGs+q1ZuX1+6nBDPcL99XGoLLbetdq8o+oBGCGDaFVGKJgcCzU/AiOkn8T3Z9md7sKNTDwYI6SL5mWE4smxSMyPwAjxkv5urHl1rCqOsNbHgkos5EzoytdNa+MIeX0sqKRe/lW7/hX1BnEs8hNZEEq+rce4Vm+0aBZH2N4HLDR8C07LOBYk0kvzd2a1n+28eawLi2VvPzkOGCE+7L4bDeM4oBILDhPaI44DKqnnedV2jeMYoeTrdYzrFgfGx50oSMQBiTggEQck4oBEHJD+AtWEzJUBWXnRAAAAAElFTkSuQmCC">
+  <style>
+    :root {
+      --bg: #131F24;
+      --surface: #1B2B32;
+      --surface-2: #22363F;
+      --border: #2F4652;
+      --text: #F1F7F9;
+      --muted: #93AEB8;
+      --green: #58CC02;
+      --green-dark: #46A302;
+      --blue: #1CB0F6;
+      --blue-dark: #1899D6;
+      --orange: #FF9600;
+      --orange-dark: #CC7800;
+      --red: #FF4B4B;
+      --red-dark: #CC3B3B;
+      --purple: #CE82FF;
+      --purple-dark: #A559D9;
+      --gold: #FFC800;
+      --gold-dark: #CCA000;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    input, textarea, pre, code {
+      user-select: text;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100%;
+      overscroll-behavior-y: contain;
+      touch-action: manipulation;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(19, 31, 36, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border);
+      padding: calc(10px + var(--safe-top)) 14px 10px;
+    }
+    .topbar-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.2px;
+    }
+    .brand-badge {
+      background: var(--green);
+      color: #0E1A00;
+      font-weight: 900;
+      font-size: 0.8rem;
+      padding: 4px 7px;
+      border-radius: 9px;
+      border-bottom: 3px solid var(--green-dark);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .stats-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: nowrap;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-bottom-width: 4px;
+      color: var(--text);
+      padding: 5px 10px;
+      border-radius: 13px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: transform 0.08s;
+    }
+    .pill:active {
+      transform: translateY(2px);
+      border-bottom-width: 2px;
+    }
+    .pill.streak { color: var(--orange); }
+    .pill.frozen { color: #67E8F9; border-color: #1E5A6E; }
+    .pill.xp { color: var(--gold); cursor: default; }
+    .pill.install-btn {
+      background: #173445;
+      border-color: var(--blue-dark);
+      color: #7DD3FC;
+    }
+    .cloud-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--muted);
+      display: inline-block;
+    }
+    .cloud-dot.ok { background: var(--green); box-shadow: 0 0 6px var(--green); }
+    .cloud-dot.syncing { background: var(--gold); }
+    .cloud-dot.err { background: var(--red); }
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 16px 14px calc(36px + var(--safe-bottom));
+    }
+
+    /* PWA INSTALL BANNER ON MAP */
+    .pwa-banner {
+      background: linear-gradient(135deg, #173342, #1B2B32);
+      border: 2px solid #26536B;
+      border-bottom-width: 4px;
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .pwa-banner-text {
+      font-size: 0.86rem;
+      line-height: 1.35;
+    }
+    .pwa-banner-text strong {
+      color: #7DD3FC;
+      display: block;
+      font-size: 0.94rem;
+      margin-bottom: 2px;
+    }
+
+    /* REVIEW ERRORS BANNER */
+    .review-card {
+      background: linear-gradient(135deg, #33202A, #1F2933);
+      border: 2px solid #6E2D3E;
+      border-bottom-width: 4px;
+      border-radius: 18px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .review-info h4 {
+      margin: 0 0 3px;
+      font-size: 0.98rem;
+      color: #FDA4AF;
+    }
+    .review-info p {
+      margin: 0;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    /* 3D DUOLINGO BUTTONS */
+    .btn {
+      appearance: none;
+      border: none;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.4px;
+      padding: 12px 18px;
+      cursor: pointer;
+      transition: transform 0.07s, filter 0.12s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-transform: uppercase;
+    }
+    .btn:active:not(:disabled) {
+      transform: translateY(3px);
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .btn-green { background: var(--green); color: #0B1900; border-bottom: 4px solid var(--green-dark); }
+    .btn-blue { background: var(--blue); color: #041E2B; border-bottom: 4px solid var(--blue-dark); }
+    .btn-orange { background: var(--orange); color: #241300; border-bottom: 4px solid var(--orange-dark); }
+    .btn-red { background: var(--red); color: #fff; border-bottom: 4px solid var(--red-dark); }
+    .btn-ghost { background: var(--surface-2); color: var(--text); border: 2px solid var(--border); border-bottom-width: 4px; }
+    .btn-sm { padding: 8px 13px; font-size: 0.8rem; border-radius: 11px; }
+
+    /* UNIT CARDS & PATH */
+    .unit-section {
+      margin-bottom: 26px;
+    }
+    .unit-header {
+      border-radius: 18px;
+      padding: 15px 18px;
+      color: #081800;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .unit-header.locked-unit {
+      opacity: 0.78;
+    }
+    .unit-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      background: rgba(0, 0, 0, 0.2);
+      color: #fff;
+      padding: 3px 9px;
+      border-radius: 99px;
+      margin-bottom: 5px;
+    }
+    .unit-header h3 {
+      margin: 0 0 4px;
+      font-size: 1.1rem;
+      color: #fff;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.28);
+    }
+    .unit-header p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.92);
+      line-height: 1.3;
+    }
+
+    .nodes-path {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      padding: 4px 0 8px;
+    }
+    .node-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+    .node-wrap:nth-child(2) { transform: translateX(-34px); }
+    .node-wrap:nth-child(3) { transform: translateX(34px); }
+    .node-wrap:nth-child(4) { transform: translateX(0px); }
+
+    .node-btn {
+      width: 74px;
+      height: 70px;
+      border-radius: 50%;
+      border: none;
+      font-size: 1.75rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      transition: transform 0.08s;
+    }
+    .node-btn:active:not(.locked) {
+      transform: translateY(4px);
+    }
+    .node-btn.locked {
+      background: #253842 !important;
+      border-bottom: 6px solid #19272E !important;
+      color: #607B88;
+      cursor: pointer;
+      filter: grayscale(0.4);
+    }
+    .node-btn.current-pulse::after {
+      content: "INIZIA";
+      position: absolute;
+      top: -26px;
+      background: #fff;
+      color: #131F24;
+      font-size: 0.68rem;
+      font-weight: 900;
+      padding: 3px 8px;
+      border-radius: 8px;
+      letter-spacing: 0.5px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.35);
+      animation: floaty 1.5s ease-in-out infinite;
+    }
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+    .node-label {
+      margin-top: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+      text-align: center;
+      max-width: 160px;
+    }
+    .stars-row {
+      font-size: 0.78rem;
+      margin-top: 2px;
+      letter-spacing: 2px;
+    }
+
+    /* QUIZ SCREEN (FULLSCREEN APP EXPERIENCE) */
+    .quiz-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: var(--bg);
+      display: none;
+      flex-direction: column;
+      padding-top: var(--safe-top);
+    }
+    .quiz-screen.active {
+      display: flex;
+    }
+    .quiz-top {
+      max-width: 680px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 12px 16px 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .close-quiz {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 1.5rem;
+      font-weight: 800;
+      cursor: pointer;
+      padding: 4px 6px;
+    }
+    .progress-track {
+      flex: 1;
+      height: 15px;
+      background: var(--surface-2);
+      border-radius: 99px;
+      overflow: hidden;
+      position: relative;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--green);
+      border-radius: 99px;
+      transition: width 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+      position: relative;
+    }
+    .progress-fill::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 8px;
+      right: 8px;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.28);
+      border-radius: 99px;
+    }
+    .hearts-box {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 900;
+      color: var(--red);
+      font-size: 1.02rem;
+    }
+
+    .quiz-body {
+      flex: 1;
+      overflow-y: auto;
+      max-width: 680px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 10px 16px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .q-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .q-badge {
+      font-size: 0.74rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      color: var(--blue);
+    }
+    .q-badge.retry {
+      background: #3B232A;
+      color: #FDA4AF;
+    }
+    .sos-btn {
+      background: #2B243D;
+      border: 2px solid #5D4391;
+      border-bottom-width: 3px;
+      color: #E9D5FF;
+      border-radius: 10px;
+      padding: 5px 10px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .q-prompt {
+      font-size: 1.16rem;
+      font-weight: 800;
+      line-height: 1.35;
+      margin: 2px 0;
+    }
+
+    /* VISUAL BLOCKS & PSEUDOCODE */
+    .visual-card {
+      background: #0E171B;
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 13px 14px;
+    }
+    .code-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.96rem;
+      line-height: 1.55;
+      color: #E2F1F8;
+      margin: 0;
+      white-space: pre-wrap;
+    }
+    .kw { color: #C084FC; font-weight: 700; }
+    .op { color: #38BDF8; font-weight: 700; }
+    .num { color: #FBBF24; font-weight: 700; }
+
+    .oii-blocks {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .oii-blk {
+      padding: 9px 13px;
+      border-radius: 11px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      border-bottom: 3px solid rgba(0,0,0,0.28);
+    }
+    .oii-blk.orange { background: #F59E0B; color: #1E1100; }
+    .oii-blk.purple { background: #C026D3; color: #fff; }
+    .oii-blk.green { background: #22C55E; color: #05220F; border-radius: 99px; text-align: center; }
+    .oii-blk.yellow { background: #FACC15; color: #231B00; }
+    .oii-blk.code { background: #1B2B32; color: #7DD3FC; border: 1px solid #2F4652; }
+
+    /* OPTIONS & NUMBER INPUT */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 2px;
+    }
+    .opt-btn {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-bottom-width: 4px;
+      border-radius: 15px;
+      padding: 13px 14px;
+      color: var(--text);
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      transition: transform 0.06s, border-color 0.12s, background 0.12s;
+    }
+    .opt-btn:active:not(:disabled) {
+      transform: translateY(2px);
+    }
+    .opt-key {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 2px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .opt-btn.selected {
+      background: #163344;
+      border-color: var(--blue);
+      color: #7DD3FC;
+    }
+    .opt-btn.selected .opt-key {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+    .opt-btn.correct {
+      background: #173612;
+      border-color: var(--green);
+      color: #A3E635;
+    }
+    .opt-btn.wrong {
+      background: #3B181E;
+      border-color: var(--red);
+      color: #FDA4AF;
+    }
+
+    .num-input-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .num-field {
+      width: 100%;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-bottom-width: 4px;
+      border-radius: 15px;
+      padding: 14px 16px;
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--text);
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      outline: none;
+    }
+    .num-field:focus {
+      border-color: var(--blue);
+    }
+    .quick-pad {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+    }
+    .pad-key {
+      background: var(--surface-2);
+      border: 2px solid var(--border);
+      border-bottom-width: 3px;
+      color: var(--text);
+      border-radius: 11px;
+      padding: 10px 0;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .pad-key:active { transform: translateY(2px); }
+
+    /* QUIZ BOTTOM FOOTER / FEEDBACK DRAWER */
+    .quiz-footer {
+      border-top: 2px solid var(--border);
+      background: var(--bg);
+      padding: 13px 16px calc(13px + var(--safe-bottom));
+    }
+    .quiz-footer.fb-ok {
+      background: #132C0E;
+      border-top-color: var(--green);
+    }
+    .quiz-footer.fb-err {
+      background: #31151A;
+      border-top-color: var(--red);
+    }
+    .quiz-footer-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .fb-title {
+      font-weight: 900;
+      font-size: 1.04rem;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .fb-ok .fb-title { color: #86EFAC; }
+    .fb-err .fb-title { color: #FDA4AF; }
+    .fb-explain {
+      font-size: 0.9rem;
+      line-height: 1.38;
+      color: var(--text);
+    }
+
+    /* MODALS */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(6, 12, 15, 0.78);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-bottom-width: 5px;
+      border-radius: 22px;
+      max-width: 520px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 20px;
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .modal-head h3 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 14px;
+      background: var(--bg);
+      padding: 5px;
+      border-radius: 13px;
+    }
+    .tab-btn {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 8px 6px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .field-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--muted);
+      margin: 10px 0 5px;
+    }
+    .text-input, .area-input {
+      width: 100%;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      color: var(--text);
+      font-size: 0.9rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .area-input {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    /* STREAK 7-DAY STRIP */
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin: 14px 0;
+    }
+    .day-cell {
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 4px;
+      text-align: center;
+    }
+    .day-cell.trained { border-color: var(--orange); background: #2E2010; }
+    .day-cell.holiday { border-color: #22D3EE; background: #112A36; }
+    .day-cell.buffer { border-color: #A78BFA; background: #211B38; }
+    .day-name { font-size: 0.7rem; color: var(--muted); font-weight: 800; }
+    .day-icon { font-size: 1.15rem; margin: 4px 0 2px; }
+    .day-num { font-size: 0.72rem; font-weight: 700; }
+
+    /* VICTORY OVERLAY */
+    .victory-card {
+      text-align: center;
+      padding: 10px 4px;
+    }
+    .victory-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .v-stat {
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 8px;
+    }
+    .v-stat .val { font-size: 1.3rem; font-weight: 900; display: block; }
+    .v-stat .lbl { font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+
+    .status-note {
+      font-size: 0.82rem;
+      padding: 9px 12px;
+      border-radius: 11px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">&lt;/&gt;</span>
+        <span>OII Quest</span>
+      </div>
+      <div class="stats-row">
+        <button class="pill streak" id="btnStreak" title="Calendario Slancio">
+          <span id="streakIcon">🔥</span>
+          <span id="streakVal">0</span>
+        </button>
+        <div class="pill xp" title="Punti Esperienza">
+          <span>⚡</span>
+          <span id="xpVal">0</span>
+        </div>
+        <button class="pill" id="btnSound" title="Audio Retro 8-bit">🔊</button>
+        <button class="pill" id="btnFullscreen" title="Schermo Intero" style="display:none;">⛶</button>
+        <button class="pill install-btn" id="btnInstallTop" title="Installa App" style="display:none;">📲</button>
+        <button class="pill" id="btnCloud" title="Sincronizza Foglio Google">
+          <span>☁️</span>
+          <span class="cloud-dot" id="cloudDot"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME MAP -->
+  <main class="container" id="homeScreen">
+    <div class="pwa-banner" id="pwaBanner" style="display:none;">
+      <div class="pwa-banner-text">
+        <strong>📲 Installa OII Quest a tutto schermo</strong>
+        <span>Usala come una vera app su telefono, tablet o PC senza barra del browser.</span>
+      </div>
+      <button class="btn btn-blue btn-sm" id="btnInstallBanner">Installa</button>
+    </div>
+
+    <div class="review-card" id="reviewBanner" style="display:none;">
+      <div class="review-info">
+        <h4>🎯 Ripasso Errori (<span id="mistakeCount">0</span>)</h4>
+        <p>Allenati sulle micro-domande sbagliate per blindare i punti in gara.</p>
+      </div>
+      <button class="btn btn-red btn-sm" id="btnStartReview">Ripassa</button>
+    </div>
+
+    <div id="roadmapContainer"></div>
+  </main>
+
+  <!-- FULLSCREEN QUIZ VIEW -->
+  <section class="quiz-screen" id="quizScreen">
+    <div class="quiz-top">
+      <button class="close-quiz" id="btnQuitQuiz" aria-label="Esci">✕</button>
+      <div class="progress-track">
+        <div class="progress-fill" id="quizProgress" style="width: 0%;"></div>
+      </div>
+      <div class="hearts-box">
+        <span>❤️</span>
+        <span id="heartsVal">3</span>
+      </div>
+    </div>
+
+    <div class="quiz-body" id="quizBody"></div>
+
+    <div class="quiz-footer" id="quizFooter">
+      <div class="quiz-footer-inner">
+        <div id="feedbackArea" style="display:none;">
+          <div class="fb-title" id="fbTitle"></div>
+          <div class="fb-explain" id="fbExplain"></div>
+        </div>
+        <button class="btn btn-green" id="btnQuizAction" style="width:100%;" disabled>Controlla</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STREAK MODAL -->
+  <div class="modal-backdrop" id="streakModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>🔥 Slancio Giornaliero</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeModal('streakModal')">Chiudi</button>
+      </div>
+      <div id="streakTodayBadge" class="status-note" style="margin-top:0;"></div>
+      <div class="week-grid" id="weekGrid"></div>
+      <div class="status-note">
+        <strong>Regole anti-stress attive:</strong><br>
+        • 🛡️ <strong>1 giorno cuscinetto sempre attivo:</strong> se salti un singolo giorno feriale per studio o verifiche, lo slancio resta congelato in automatico.<br>
+        • ❄️ <strong>Domeniche e Feste sempre protette:</strong> nei giorni festivi lo slancio non scade mai, ma se ti alleni sali comunque di <strong>+1</strong>!
+      </div>
+    </div>
+  </div>
+
+  <!-- SOS PAPA & TIP MODAL -->
+  <div class="modal-backdrop" id="infoModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="infoModalTitle">Info</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeModal('infoModal')">Chiudi</button>
+      </div>
+      <div id="infoModalBody" style="font-size:0.93rem; line-height:1.48;"></div>
+      <div id="infoModalActions" style="margin-top:16px;"></div>
+    </div>
+  </div>
+
+  <!-- CLOUD SYNC & UNITS MODAL -->
+  <div class="modal-backdrop" id="cloudModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>☁️ Cloud Drive &amp; Unità</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeModal('cloudModal')">Chiudi</button>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" id="tabBtn1" onclick="switchCloudTab(1)">1. Cloud Sync</button>
+        <button class="tab-btn" id="tabBtn2" onclick="switchCloudTab(2)">2. Backup Locale</button>
+        <button class="tab-btn" id="tabBtn3" onclick="switchCloudTab(3)">3. Unità e Script</button>
+      </div>
+
+      <!-- TAB 1 -->
+      <div id="cloudTab1">
+        <label class="field-label">URL App Web di Google Apps Script (termina con /exec)</label>
+        <input type="url" class="text-input" id="inpGasUrl" placeholder="https://script.google.com/macros/s/.../exec">
+        <label class="field-label">PIN Personale (lo stesso su PC, telefono e tablet)</label>
+        <input type="text" class="text-input" id="inpGasPin" placeholder="Es. oii2027-marco">
+        <div style="display:flex; gap:8px; margin-top:14px; flex-wrap:wrap;">
+          <button class="btn btn-green btn-sm" style="flex:1;" onclick="saveAndSyncCloud()">Salva e Sincronizza</button>
+          <button class="btn btn-blue btn-sm" onclick="pullFromCloudOnly()">Scarica dal Cloud</button>
+        </div>
+        <div class="status-note" id="cloudStatusMsg">Non ancora collegato a un Foglio Google. I progressi sono salvati sul dispositivo.</div>
+      </div>
+
+      <!-- TAB 2 -->
+      <div id="cloudTab2" style="display:none;">
+        <label class="field-label">Riga [Stato OII] da incollare in chat a Gemini</label>
+        <input type="text" class="text-input" id="outChatState" readonly>
+        <button class="btn btn-blue btn-sm" style="margin-top:8px; width:100%;" onclick="copyTextField('outChatState', 'Riga [Stato OII] copiata!')">Copia [Stato OII]</button>
+
+        <label class="field-label" style="margin-top:16px;">Codice di Backup Portatile (OII-V2-...)</label>
+        <textarea class="area-input" id="ioBackupCode" placeholder="Incolla qui un codice OII-V2-... per ripristinare"></textarea>
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <button class="btn btn-ghost btn-sm" style="flex:1;" onclick="exportBackupCode()">Genera &amp; Copia</button>
+          <button class="btn btn-orange btn-sm" style="flex:1;" onclick="importBackupCode()">Ripristina Codice</button>
+        </div>
+      </div>
+
+      <!-- TAB 3 -->
+      <div id="cloudTab3" style="display:none;">
+        <label class="field-label">Sblocca Nuova Unità (incolla pacchetto JSON generato in chat)</label>
+        <textarea class="area-input" id="inpUnitJson" placeholder='{"unitId":"u2_1","title":"Unità 2.1","lessons":{...}}'></textarea>
+        <button class="btn btn-green btn-sm" style="margin-top:8px; width:100%;" onclick="importUnitPackage()">Importa Unità (+ Sync Cloud)</button>
+
+        <label class="field-label" style="margin-top:18px;">Codice Google Apps Script per il tuo Foglio Google (Codice.gs)</label>
+        <textarea class="area-input" id="gasScriptBox" readonly></textarea>
+        <button class="btn btn-blue btn-sm" style="margin-top:8px; width:100%;" onclick="copyTextField('gasScriptBox', 'Codice Apps Script copiato negli appunti!')">Copia Script Apps Script</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DATI CORSO BASE V2.0 (Mappa 10 Unita + 40 Micro-Domande Unita 1.1)
+    // =========================================================================
+    const ROADMAP = [{"id": "u1_1", "step": 1, "code": "Unità 1.1", "domain": "Codice OII", "color": "#58CC02", "shadow": "#46A302", "title": "Pseudocodice OII, blocchi e stato", "subtitle": "Assegnazioni <-, intervalli [0...N), soglie annidate e divisione intera", "lessons": [{"id": "u1_1_l1", "num": 1, "title": "Blocchi e pseudocodice", "icon": "🧱", "boss": false}, {"id": "u1_1_l2", "num": 2, "title": "Stato e soglie annidate", "icon": "🥕", "boss": false}, {"id": "u1_1_l3", "num": 3, "title": "Logica, divisione e resto", "icon": "➗", "boss": false}, {"id": "u1_1_l4", "num": 4, "title": "Mini-Boss 1.1 (.1 → .2)", "icon": "👑", "boss": true}]}, {"id": "u2_1", "step": 2, "code": "Unità 2.1", "domain": "Logica", "color": "#1CB0F6", "shadow": "#1899D6", "title": "Bilance, caso peggiore e potenze di 2", "subtitle": "Disuguaglianze visive, avversario furbo e ricerca dimezzata su 512 porte", "lessons": [{"id": "u2_1_l1", "num": 5, "title": "Bilance e disuguaglianze", "icon": "⚖️", "boss": false}, {"id": "u2_1_l2", "num": 6, "title": "Ambiguità e caso peggiore", "icon": "🛡️", "boss": false}, {"id": "u2_1_l3", "num": 7, "title": "Potenze di 2 e salti", "icon": "🦗", "boss": false}, {"id": "u2_1_l4", "num": 8, "title": "Mini-Boss 2.1 (Ricerca)", "icon": "👑", "boss": true}]}, {"id": "u3_1", "step": 3, "code": "Unità 3.1", "domain": "Algoritmi", "color": "#FF9600", "shadow": "#CC7800", "title": "Intervalli orari, coperture e budget", "subtitle": "Picco di forni, torte con 1 forno, assi sulle buche e colonne d'acqua", "lessons": [{"id": "u3_1_l1", "num": 9, "title": "Picco di sovrapposizione", "icon": "🍰", "boss": false}, {"id": "u3_1_l2", "num": 10, "title": "Massimo con 1 risorsa", "icon": "⏱️", "boss": false}, {"id": "u3_1_l3", "num": 11, "title": "Coprire buche e budget", "icon": "🪵", "boss": false}, {"id": "u3_1_l4", "num": 12, "title": "Mini-Boss 3.1 (Greedy)", "icon": "👑", "boss": true}]}, {"id": "u1_2", "step": 4, "code": "Unità 1.2", "domain": "Codice OII", "color": "#58CC02", "shadow": "#46A302", "title": "Array da zero, vicini e due puntatori", "subtitle": "Indici 0..N-1, funzione ribalta, picchi/valli e ciclo while L < R", "lessons": [{"id": "u1_2_l1", "num": 13, "title": "Array da 0 e ribalta", "icon": "📦", "boss": false}, {"id": "u1_2_l2", "num": 14, "title": "Finestre di vicini", "icon": "⛰️", "boss": false}, {"id": "u1_2_l3", "num": 15, "title": "Due puntatori L e R", "icon": "↔️", "boss": false}, {"id": "u1_2_l4", "num": 16, "title": "Mini-Boss 1.2 (Array)", "icon": "👑", "boss": true}]}, {"id": "u2_2", "step": 5, "code": "Unità 2.2", "domain": "Logica", "color": "#1CB0F6", "shadow": "#1899D6", "title": "Contare su linee, alberi e foreste", "subtitle": "Bicolorazione di alberi, componenti scollegate e segmenti su retta", "lessons": [{"id": "u2_2_l1", "num": 17, "title": "Scelte a catena su albero", "icon": "🌳", "boss": false}, {"id": "u2_2_l2", "num": 18, "title": "Foreste e nodi isolati", "icon": "🌲", "boss": false}, {"id": "u2_2_l3", "num": 19, "title": "Segmenti non sovrapposti", "icon": "📏", "boss": false}, {"id": "u2_2_l4", "num": 20, "title": "Mini-Boss 2.2 (Conteggi)", "icon": "👑", "boss": true}]}, {"id": "u3_2", "step": 6, "code": "Unità 3.2", "domain": "Algoritmi", "color": "#FF9600", "shadow": "#CC7800", "title": "Griglie, propagazione e file ottime", "subtitle": "Distanza Manhattan, diamanti su mappa, quaderni non vicini e libri", "lessons": [{"id": "u3_2_l1", "num": 21, "title": "Distanza a quadretti", "icon": "🗺️", "boss": false}, {"id": "u3_2_l2", "num": 22, "title": "Propagazione a passi", "icon": "📡", "boss": false}, {"id": "u3_2_l3", "num": 23, "title": "Somma senza vicini", "icon": "📓", "boss": false}, {"id": "u3_2_l4", "num": 24, "title": "Mini-Boss 3.2 (Riordino)", "icon": "👑", "boss": true}]}, {"id": "u1_3", "step": 7, "code": "Unità 1.3", "domain": "Codice OII", "color": "#58CC02", "shadow": "#46A302", "title": "Array come frecce e salto a N = 2027", "subtitle": "pos <- amico[pos], scovare loop e usare il resto su numeri grandi", "lessons": [{"id": "u1_3_l1", "num": 25, "title": "Saltare con amico[pos]", "icon": "🎁", "boss": false}, {"id": "u1_3_l2", "num": 26, "title": "Cicli e loop infiniti", "icon": "🔄", "boss": false}, {"id": "u1_3_l3", "num": 27, "title": "Il trucco del resto %", "icon": "🚀", "boss": false}, {"id": "u1_3_l4", "num": 28, "title": "Mini-Boss 1.3 (N=2027)", "icon": "👑", "boss": true}]}, {"id": "u2_3", "step": 8, "code": "Unità 2.3", "domain": "Logica", "color": "#1CB0F6", "shadow": "#1899D6", "title": "Invarianti, parità e livellamenti", "subtitle": "Sassolini che si dividono, righe/colonne 4x4 e pile di libri", "lessons": [{"id": "u2_3_l1", "num": 29, "title": "Ciò che resta costante", "icon": "🪨", "boss": false}, {"id": "u2_3_l2", "num": 30, "title": "Inversioni su griglia", "icon": "🏁", "boss": false}, {"id": "u2_3_l3", "num": 31, "title": "Pareggiare le altezze", "icon": "📚", "boss": false}, {"id": "u2_3_l4", "num": 32, "title": "Mini-Boss 2.3 (X=1001)", "icon": "👑", "boss": true}]}, {"id": "u3_3", "step": 9, "code": "Unità 3.3", "domain": "Algoritmi", "color": "#FF9600", "shadow": "#CC7800", "title": "Alberi e Grafi: tagli e costo minimo", "subtitle": "Lucchetti sui percorsi, connettere città e strade a senso unico", "lessons": [{"id": "u3_3_l1", "num": 33, "title": "Tagliare percorsi (Alberi)", "icon": "🔒", "boss": false}, {"id": "u3_3_l2", "num": 34, "title": "Connettere componenti", "icon": "🛣️", "boss": false}, {"id": "u3_3_l3", "num": 35, "title": "Costo minimo e sensi unici", "icon": "🏙️", "boss": false}, {"id": "u3_3_l4", "num": 36, "title": "Mini-Boss 3.3 (Grafi)", "icon": "👑", "boss": true}]}, {"id": "u1_4", "step": 10, "code": "Unità 1.4", "domain": "Codice OII", "color": "#CE82FF", "shadow": "#A559D9", "title": "Domare le .2: input ottimo e blocchi", "subtitle": "Costruire l'array che massimizza il ritorno, somme telescopiche e robot", "lessons": [{"id": "u1_4_l1", "num": 37, "title": "Massimizzare il ritorno", "icon": "📈", "boss": false}, {"id": "u1_4_l2", "num": 38, "title": "Somme che si cancellano", "icon": "🔭", "boss": false}, {"id": "u1_4_l3", "num": 39, "title": "Assemblare blocchi robot", "icon": "🤖", "boss": false}, {"id": "u1_4_l4", "num": 40, "title": "Boss Finale Corso Base", "icon": "🏆", "boss": true}]}];
+    const BUILTIN_LESSONS = {"u1_1_l1": {"title": "Blocchi e pseudocodice ufficiale", "tip": "Nelle OII la freccia ← salva un valore in una variabile. Negli intervalli [a...b] la parentesi quadra INCLUDE l'estremo, mentre la tonda in [a...b) ESCLUDE b!", "questions": [{"id": "u1_1_l1_q1", "type": "choice", "prompt": "Cosa fa questa istruzione nello pseudocodice OII?", "visual": {"kind": "blocks", "items": [{"color": "orange", "text": "imposta [ x ] a ( 5 )"}, {"color": "code", "text": "x ← 5"}]}, "options": ["Salva il numero 5 dentro x", "Controlla se x è uguale a 5", "Sottrae 5 dal valore di x", "Stampa x meno 5"], "answer": 0, "explain": "La freccia ← (o il blocco arancione 'imposta') assegna e salva il valore 5 nella variabile x.", "sos": {"focus": "Differenza tra assegnazione (←) e confronto di uguaglianza.", "q1": "Se x fosse una scatola con un'etichetta, cosa stiamo mettendo dentro la scatola?", "q2": "Stiamo facendo una domanda (vero/falso) o eseguendo un comando?"}}, {"id": "u1_1_l1_q2", "type": "choice", "prompt": "Quanto vale a dopo queste due righe?", "visual": {"kind": "code", "lines": ["a ← 4", "a ← a + 3"]}, "options": ["4", "7", "3", "12"], "answer": 1, "explain": "Prima calcoli la destra usando il vecchio valore (4 + 3 = 7) e poi salvi 7 dentro a.", "sos": {"focus": "Aggiornamento di una variabile usando il suo valore precedente.", "q1": "Quanto vale 'a' nel momento in cui calcoliamo 'a + 3' a destra della freccia?", "q2": "Quale nuovo numero finisce scritto dentro 'a'?"}}, {"id": "u1_1_l1_q3", "type": "choice", "prompt": "Quale scrittura testuale corrisponde a questo blocco condizione?", "visual": {"kind": "blocks", "items": [{"color": "green", "text": "⟨ x ≠ 10 ⟩"}]}, "options": ["x ← 10", "x == 10", "x != 10", "x <= 10"], "answer": 2, "explain": "Il punto esclamativo seguito da uguale (!=) significa 'diverso da' (≠).", "sos": {"focus": "Operatori di confronto nei blocchi verdi esagonali.", "q1": "Il simbolo ≠ chiede se due numeri sono uguali o diversi?", "q2": "In informatica quale simbolo si usa per negare l'uguale (!)? "}}, {"id": "u1_1_l1_q4", "type": "choice", "prompt": "Nel ciclo OII qui sotto, quale valore NON viene mai assunto da i?", "visual": {"kind": "svg_range", "label": "for i in [0...4) do", "nums": [0, 1, 2, 3, 4], "included": [0, 1, 2, 3]}, "options": ["0", "2", "3", "4"], "answer": 3, "explain": "La parentesi tonda finale in [0...4) esclude il 4: i assume solo 0, 1, 2 e 3.", "sos": {"focus": "Notazione degli intervalli semi-aperti [0...r) tipica delle Selezioni Scolastiche.", "q1": "Guarda la parentesi a destra del 4: è quadra ] o tonda )?", "q2": "Se ti fermi appena prima di toccare il 4, qual è l'ultimo intero che usi?"}}, {"id": "u1_1_l1_q5", "type": "choice", "prompt": "Quanti giri esegue in tutto questo ciclo con entrambe le parentesi quadre?", "visual": {"kind": "blocks", "items": [{"color": "purple", "text": "conta con [ i ] da ( 1 ) a ( 5 ) per ( 1 )"}, {"color": "code", "text": "for i in [1...5] do"}]}, "options": ["4 giri", "5 giri", "6 giri", "1 giro"], "answer": 1, "explain": "Con [1...5] entrambi gli estremi sono inclusi: i vale 1, 2, 3, 4, 5 (5 giri).", "sos": {"focus": "Conteggio degli elementi in un intervallo chiuso [1...N].", "q1": "Elenca sulle dita tutti i numeri interi partendo da 1 fino a 5 incluso.", "q2": "Perché fare semplicemente 5 - 1 darebbe un giro in meno?"}}, {"id": "u1_1_l1_q6", "type": "choice", "prompt": "Dopo queste tre istruzioni, quanto valgono x e y?", "visual": {"kind": "code", "lines": ["x ← 3", "y ← 8", "x ← y"]}, "options": ["x vale 8, y vale 8", "x vale 8, y vale 3", "x vale 3, y vale 3", "x vale 11, y vale 8"], "answer": 0, "explain": "x ← y copia il valore di y (8) dentro x, senza svuotare né cambiare y!", "sos": {"focus": "La copia tra variabili non è uno scambio.", "q1": "L'istruzione x ← y modifica la scatola a sinistra (x) o quella a destra (y)?", "q2": "Qualcuno ha mai scritto una nuova freccia verso y?"}}, {"id": "u1_1_l1_q7", "type": "choice", "prompt": "Se N = 6, qual è l'ULTIMO valore assunto da i nel ciclo?", "visual": {"kind": "code", "lines": ["N ← 6", "for i in [0...N) do"]}, "options": ["6", "5", "7", "0"], "answer": 1, "explain": "Con [0...6) si parte da 0 e ci si ferma a N - 1, quindi l'ultimo valore è 5.", "sos": {"focus": "Ultimo indice di un ciclo [0...N).", "q1": "Sostituisci N con 6: l'intervallo diventa [0...6).", "q2": "Essendo il 6 escluso dalla parentesi tonda, qual è l'intero subito prima?"}}, {"id": "u1_1_l1_q8", "type": "number", "prompt": "Scrivi il numero: quanto vale s alla fine del ciclo?", "visual": {"kind": "code", "lines": ["s ← 0", "for i in [1...3] do", "    s ← s + i", "end for"]}, "answer": 6, "explain": "Giro 1: s = 0 + 1 = 1. Giro 2: s = 1 + 2 = 3. Giro 3: s = 3 + 3 = 6.", "sos": {"focus": "Variabile accumulatore dentro un ciclo [1...3].", "q1": "Quali tre valori assume 'i' uno dopo l'altro?", "q2": "Prova a scrivere su carta la colonna di 's' sommando i tre valori."}}, {"id": "u1_1_l1_q9", "type": "number", "prompt": "Quanti giri esegue in totale questo ciclo?", "visual": {"kind": "code", "lines": ["for i in [2...7) do", "    ...", "end for"]}, "answer": 5, "explain": "i assume i valori 2, 3, 4, 5, 6: in un intervallo [l...r) il numero di giri è esattamente r - l = 7 - 2 = 5!", "sos": {"focus": "Formula rapida r - l per il numero di giri in [l...r).", "q1": "Scrivi su un foglio i valori che partono da 2 e si fermano prima di 7.", "q2": "Quanti numeri hai scritto in tutto?"}}, {"id": "u1_1_l1_q10", "type": "number", "prompt": "Quanto vale x alla fine del programma?", "visual": {"kind": "code", "lines": ["x ← 10", "for i in [0...3) do", "    x ← x - 2", "end for"]}, "answer": 4, "explain": "Il ciclo [0...3) fa 3 giri (i = 0, 1, 2). Ad ogni giro toglie 2: 10 - 2 - 2 - 2 = 4.", "sos": {"focus": "Sottrazione ripetuta in un ciclo [0...3).", "q1": "Quanti giri fa l'intervallo [0...3) con il 3 escluso?", "q2": "Se parti da 10 e togli 2 per quel numero di giri, dove atterri?"}}]}, "u1_1_l2": {"title": "Stato che sale, scende o si azzera", "tip": "Quando trovi un 'se' dentro un altro 'se' (if annidati), il secondo controllo avviene SOLO se il primo era vero, e usa il valore appena aggiornato!", "questions": [{"id": "u1_1_l2_q1", "type": "choice", "prompt": "Partendo da c = 9, quanto vale c dopo questo blocco?", "visual": {"kind": "code", "lines": ["c ← c + 3", "if c > 10 then", "    c ← c - 2", "end if"]}, "options": ["12", "10", "7", "9"], "answer": 1, "explain": "Prima c sale a 9 + 3 = 12. Poiché 12 > 10 è vero, entra nell'if e scende a 12 - 2 = 10.", "sos": {"focus": "Tracciare una variabile con soglia di riduzione (stile problema Carote).", "q1": "Quanto vale c subito dopo aver aggiunto 3?", "q2": "Quel numero supera strettamente 10?"}}, {"id": "u1_1_l2_q2", "type": "choice", "prompt": "Occhio al segno '>'! Se invece parti da c = 7, quanto vale c alla fine?", "visual": {"kind": "code", "lines": ["c ← c + 3", "if c > 10 then", "    c ← c - 2", "end if"]}, "options": ["8", "10", "7", "12"], "answer": 1, "explain": "7 + 3 fa 10. Ma 10 > 10 è FALSO (10 non è maggiore di 10!), quindi non toglie 2 e resta 10.", "sos": {"focus": "Differenza tra maggiore stretto (>) e maggiore-uguale (>=).", "q1": "Dopo aver sommato 3 a 7, c vale 10.", "q2": "La frase '10 è strettamente maggiore di 10' è vera o falsa?"}}, {"id": "u1_1_l2_q3", "type": "choice", "prompt": "In questi due if uno dentro l'altro, quando viene controllato 'c > 15'?", "visual": {"kind": "blocks", "items": [{"color": "yellow", "text": "se ⟨ c > 10 ⟩ fai:  c ← c - 2  →  se ⟨ c > 15 ⟩ fai: c ← 0"}]}, "options": ["Solo se c > 10 era vero, DOPO aver tolto 2", "Sempre, anche se c <= 10", "Prima di togliere 2 a c", "Solo quando c è uguale a 10"], "answer": 0, "explain": "Il secondo 'se' sta dentro il primo e viene dopo 'c ← c - 2', quindi testa il valore già diminuito di 2.", "sos": {"focus": "Ordine sequenziale negli if annidati (trappola classica OII 2026).", "q1": "Se la prima porta (c > 10) è chiusa, puoi raggiungere il secondo controllo?", "q2": "Se entri, quale istruzione incontri prima del controllo c > 15?"}}, {"id": "u1_1_l2_q4", "type": "choice", "prompt": "Se c vale 18 prima di questo codice, quanto vale c alla fine?", "visual": {"kind": "code", "lines": ["if c > 10 then", "    c ← c - 2", "    if c > 15 then", "        c ← 0", "    end if", "end if"]}, "options": ["16", "0", "18", "15"], "answer": 1, "explain": "18 > 10 è vero → c diventa 16. Subito dopo 16 > 15 è ancora vero → c viene azzerato a 0!", "sos": {"focus": "Esecuzione passo-passo di due soglie consecutive.", "q1": "Parti da 18 e togli 2: quanto hai in mano adesso?", "q2": "Il numero che hai in mano supera ancora 15?"}}, {"id": "u1_1_l2_q5", "type": "choice", "prompt": "E se invece c vale 17 prima dello stesso identico codice?", "visual": {"kind": "code", "lines": ["if c > 10 then", "    c ← c - 2", "    if c > 15 then", "        c ← 0", "    end if", "end if"]}, "options": ["0", "15", "17", "13"], "answer": 1, "explain": "17 > 10 è vero → c scende a 15. Ora controlla 15 > 15 che è FALSO! Quindi non si azzera e resta 15.", "sos": {"focus": "Caso limite sulla soglia interna dopo una sottrazione.", "q1": "Quanto diventa c appena esegui 17 - 2?", "q2": "Con quel nuovo valore, la condizione 'c > 15' scatta oppure no?"}}, {"id": "u1_1_l2_q6", "type": "choice", "prompt": "Parti con panini = 2. Se chiosco è VERO e salita è FALSO, con quanti panini resti?", "visual": {"kind": "code", "lines": ["if chiosco then", "    panini ← panini + 2", "    if salita then panini ← panini - 2", "else", "    if salita then panini ← panini - 1", "end if"]}, "options": ["2", "3", "4", "1"], "answer": 2, "explain": "Entri nel ramo chiosco: compri 2 panini (2 + 2 = 4). Non c'è salita, e il ramo 'else' si salta. Resti con 4!", "sos": {"focus": "Rami if / else mutualmente esclusivi (problema Panini OII 2025).", "q1": "Se chiosco è VERO, il blocco sotto 'else' viene mai guardato?", "q2": "Dopo aver aggiunto 2 panini, l'if della salita è vero o falso?"}}, {"id": "u1_1_l2_q7", "type": "choice", "prompt": "Stesso codice: parti con panini = 3, chiosco è FALSO e salita è VERO. Quanti ne restano?", "visual": {"kind": "code", "lines": ["if chiosco then", "    panini ← panini + 2", "    if salita then panini ← panini - 2", "else", "    if salita then panini ← panini - 1", "end if"]}, "options": ["1", "2", "3", "5"], "answer": 1, "explain": "Chiosco è falso → vai dritto nell'else. Lì salita è vero → mangi 1 solo panino: 3 - 1 = 2.", "sos": {"focus": "Seguire il ramo 'altrimenti' (else) con condizione interna.", "q1": "Poiché non c'è il chiosco, salti subito dopo la parola 'else'.", "q2": "Quanti panini toglie la salita quando non c'era il chiosco?"}}, {"id": "u1_1_l2_q8", "type": "number", "prompt": "Traccia i 3 giri: quanto vale p alla fine?", "visual": {"kind": "code", "lines": ["p ← 5", "for i in [1...3] do", "    p ← p + 4", "    if p >= 10 then p ← p - 5", "end for"]}, "answer": 7, "explain": "Giro 1: 5+4=9 (<10 → 9). Giro 2: 9+4=13 (>=10 → 8). Giro 3: 8+4=12 (>=10 → 7).", "sos": {"focus": "Tabella su carta per 3 giri con soglia >= 10.", "q1": "Scrivi 3 righe su carta: al Giro 1 p diventa 9. Scatta il -5?", "q2": "Al Giro 2 riparti da 9, aggiungi 4 (=13) e togli 5: quanto porti al Giro 3?"}}, {"id": "u1_1_l2_q9", "type": "number", "prompt": "Quanto vale x al termine dei 4 giri?", "visual": {"kind": "code", "lines": ["x ← 0", "for i in [1...4] do", "    x ← x + 5", "    if x > 12 then x ← 0", "end for"]}, "answer": 5, "explain": "Giro 1: 5. Giro 2: 10. Giro 3: 15 > 12 → si azzera a 0! Giro 4: 0 + 5 = 5.", "sos": {"focus": "Azzeramento periodico di una variabile di stato.", "q1": "In quale dei 4 giri x supera per la prima volta 12?", "q2": "Una volta tornato a 0 al terzo giro, cosa succede nel quarto e ultimo giro?"}}, {"id": "u1_1_l2_q10", "type": "number", "prompt": "Quanto vale bonus alla fine del ciclo?", "visual": {"kind": "code", "lines": ["bonus ← 0;  e ← 2", "for i in [1...4] do", "    e ← e + 2", "    if e > 5 then", "        bonus ← bonus + 1;  e ← 3", "    end if", "end for"]}, "answer": 2, "explain": "G1: e=4. G2: e=6 (>5 → bonus=1, e=3). G3: e=5 (>5 falso!). G4: e=7 (>5 → bonus=2, e=3).", "sos": {"focus": "Tracciare due variabili accoppiate (e, bonus) senza distrarsi su e = 5.", "q1": "Fai una tabellina con due colonne: 'e' e 'bonus'. Al giro 2 'e' tocca 6 e riparte da 3.", "q2": "Al giro 3, 3 + 2 fa 5: la condizione '5 > 5' è vera o falsa?"}}]}, "u1_1_l3": {"title": "Logica and/or/not, divisione intera e resto", "tip": "Tra numeri interi la divisione / taglia via i decimali (7 / 2 = 3), mentre % dà il resto (7 % 2 = 1). Dimezzare con j ← j / 2 è uno schema amatissimo dalle OII!", "questions": [{"id": "u1_1_l3_q1", "type": "choice", "prompt": "Se j è una variabile intera (integer), quanto vale j dopo j ← 7 / 2?", "visual": {"kind": "code", "lines": ["variable j: integer", "j ← 7 / 2"]}, "options": ["3.5", "3", "4", "1"], "answer": 1, "explain": "La divisione intera tronca sempre la parte dopo la virgola senza arrotondare: 3.5 diventa 3.", "sos": {"focus": "Divisione intera (troncamento verso zero).", "q1": "Quante volte intere ci sta il 2 dentro il 7?", "q2": "In una variabile 'integer' possono entrare cifre con la virgola?"}}, {"id": "u1_1_l3_q2", "type": "choice", "prompt": "Quanto vale il resto della divisione 14 % 4?", "visual": {"kind": "blocks", "items": [{"color": "orange", "text": "14 = 4 × 3 + resto  →  14 % 4"}]}, "options": ["3", "2", "4", "0"], "answer": 1, "explain": "Il 4 nel 14 ci sta 3 volte (4 × 3 = 12) e avanzano 2 unità: il resto è 2.", "sos": {"focus": "Operatore modulo / resto (%).", "q1": "Qual è il più grande multiplo di 4 che non supera 14?", "q2": "Quanto manca da quel multiplo per arrivare a 14?"}}, {"id": "u1_1_l3_q3", "type": "choice", "prompt": "Quando risulta VERA una condizione doppia collegata da 'and' (e)?", "visual": {"kind": "blocks", "items": [{"color": "green", "text": "⟨ A > 5 ⟩  e  ⟨ B < 10 ⟩"}]}, "options": ["Solo quando ENTRAMBE le parti sono vere", "Basta che almeno una delle due sia vera", "Quando entrambe sono false", "Quando A è uguale a B"], "answer": 0, "explain": "Con 'and' servono tutte e due vere; con 'or' invece basta che almeno una sia vera.", "sos": {"focus": "Tabella di verità dell'operatore logico AND.", "q1": "Se prometti 'porto l'acqua E i panini', mantieni la promessa se porti solo l'acqua?", "q2": "Quindi quante delle due condizioni devono verificarsi?"}}, {"id": "u1_1_l3_q4", "type": "choice", "prompt": "Se x = 6, qual è il risultato della condizione 'not (x == 6)'?", "visual": {"kind": "blocks", "items": [{"color": "green", "text": "non ⟨ x = 6 ⟩   (con x = 6)"}]}, "options": ["Vera", "Falsa"], "answer": 1, "explain": "Dentro la parentesi x == 6 è Vera; l'operatore 'not' (non) la ribalta in Falsa.", "sos": {"focus": "Negazione logica NOT (usata nei blocchi del robot OII 2025).", "q1": "Valuta prima solo il pezzo interno: x è uguale a 6?", "q2": "Cosa fa la parola 'non' davanti a un'affermazione vera?"}}, {"id": "u1_1_l3_q5", "type": "choice", "prompt": "Guarda i tre numeri A[0]=2, A[1]=6, A[2]=4. Per i = 1 la condizione di 'picco' è vera?", "visual": {"kind": "svg_peak", "vals": [2, 6, 4], "cond": "A[1] > A[0]  and  A[1] > A[2]"}, "options": ["Sì, perché 6 > 2 e anche 6 > 4", "No, perché 2 è minore di 4", "No, serve che siano in ordine crescente"], "answer": 0, "explain": "6 supera sia il vicino sinistro (2) sia il vicino destro (4), quindi è un picco!", "sos": {"focus": "Confronto di un elemento coi due vicini A[i-1] e A[i+1] (OII 2026).", "q1": "Sostituisci i valori: A[1] è 6, A[0] è 2, A[2] è 4.", "q2": "6 > 2 è vera? E 6 > 4 è vera?"}}, {"id": "u1_1_l3_q6", "type": "choice", "prompt": "Quali valori assume j dentro il ciclo prima di fermarsi?", "visual": {"kind": "code", "lines": ["j ← 13", "while j >= 1 do", "    stampa(j)", "    j ← j / 2", "end while"]}, "options": ["13, 6, 3, 1", "13, 7, 4, 2, 1", "13, 6, 3", "13, 6, 3, 1, 0"], "answer": 0, "explain": "Dimezzando per interi: 13 → 6 → 3 → 1 → 0. Quando j diventa 0 il while (0 >= 1) si ferma!", "sos": {"focus": "Catena di dimezzamenti interi j ← j / 2 (Domanda 8.1 OII 2024).", "q1": "Quanto fa 13 diviso 2 senza decimali? E poi diviso 2 ancora?", "q2": "Quando j vale 1 entra ancora nel ciclo (1 >= 1)? E dopo 1 / 2 quanto diventa?"}}, {"id": "u1_1_l3_q7", "type": "choice", "prompt": "Una luce cambia colore ogni passo seguendo un ciclo di 4 colori. Al passo 42 che posizione del ciclo occupa?", "visual": {"kind": "blocks", "items": [{"color": "orange", "text": "42 ÷ 4 = 10 cicli completi  +  resto ?"}]}, "options": ["La 2ª posizione (resto 2)", "La 4ª posizione (resto 0)", "La 1ª posizione (resto 1)", "La 3ª posizione (resto 3)"], "answer": 0, "explain": "42 % 4 = 2: dopo 10 giri completi da 4 passi ciascuno (40), fai ancora 2 passi!", "sos": {"focus": "Usare il resto % per saltare i cicli ripetuti.", "q1": "Al passo 4, 8, 12... fino a 40 il ciclo ricomincia sempre uguale.", "q2": "Quanti passi restano da 40 per arrivare a 42?"}}, {"id": "u1_1_l3_q8", "type": "number", "prompt": "Quanti giri esegue questo ciclo while prima che j scenda a 0?", "visual": {"kind": "code", "lines": ["j ← 9;  giri ← 0", "while j >= 1 do", "    giri ← giri + 1", "    j ← j / 2", "end while"]}, "answer": 4, "explain": "j assume i valori 9 (giro 1), 4 (giro 2), 2 (giro 3), 1 (giro 4) e poi diventa 0: 4 giri!", "sos": {"focus": "Contare i passi di dimezzamento di un intero.", "q1": "Scrivi in fila i valori di j partendo da 9 e dimezzando ogni volta senza virgola.", "q2": "Conta quanti numeri >= 1 ci sono nella tua fila!"}}, {"id": "u1_1_l3_q9", "type": "number", "prompt": "Quanto vale conta alla fine del ciclo?", "visual": {"kind": "code", "lines": ["conta ← 0", "for i in [1...10] do", "    if i % 3 == 0 or i == 1 then", "        conta ← conta + 1", "    end if", "end for"]}, "answer": 4, "explain": "Con 'or' basta una condizione vera: i = 1 (per i == 1) più i multipli di 3 tra 1 e 10 (3, 6, 9). Totale: 4.", "sos": {"focus": "Condizione OR combinata con multipli (i % 3 == 0).", "q1": "Quali numeri tra 1 e 10 danno resto 0 se divisi per 3?", "q2": "Ricordati di aggiungere anche il caso speciale 'or i == 1'!"}}, {"id": "u1_1_l3_q10", "type": "number", "prompt": "Con variabili intere, quanto vale ris?", "visual": {"kind": "code", "lines": ["a ← 17;  b ← 5", "ris ← (a / b) + (a % b)"]}, "answer": 5, "explain": "Quoziente intero: 17 / 5 = 3. Resto: 17 % 5 = 2. Somma: 3 + 2 = 5.", "sos": {"focus": "Combinare divisione intera (/) e resto (%) sullo stesso numero.", "q1": "Quante volte intere sta il 5 nel 17? Quello è (a / b).", "q2": "Quanto avanza da 5 × 3 per arrivare a 17? Quello è (a % b). Ora sommali!"}}]}, "u1_1_l4": {"title": "Mini-Boss 1.1: Sfida .1 e primo salto .2", "tip": "Sfida Boss! Qui uniamo tutto quello che hai visto nell'Unità 1.1: estremi dei cicli, soglie, dimezzamenti e il trucco del ciclo periodico per rispondere subito su N = 2027!", "questions": [{"id": "u1_1_l4_q1", "type": "choice", "prompt": "Se N = 9, quanti valori diversi assume i in questo ciclo (tipico di picchi_valli)?", "visual": {"kind": "code", "lines": ["N ← 9", "for i in [1...N - 2] do"]}, "options": ["6 valori", "7 valori", "8 valori", "9 valori"], "answer": 1, "explain": "N - 2 = 7, e le parentesi sono entrambe quadre [1...7]: i assume 1, 2, 3, 4, 5, 6, 7 (7 valori).", "sos": {"focus": "Estremi calcolati con formule dentro parentesi quadre [1...N-2].", "q1": "Quanto vale N - 2 se N è 9?", "q2": "Quanti interi ci sono da 1 fino a quel numero incluso?"}}, {"id": "u1_1_l4_q2", "type": "choice", "prompt": "Se x = 4, quale valore riceve r?", "visual": {"kind": "code", "lines": ["if x > 4 then r ← 1", "else if x >= 4 then r ← 2", "else r ← 3"]}, "options": ["r ← 1", "r ← 2", "r ← 3"], "answer": 1, "explain": "Il primo test 4 > 4 è falso; passa all'else if dove 4 >= 4 è vero, quindi r ← 2.", "sos": {"focus": "Catena if / else if sui valori di confine.", "q1": "4 è strettamente maggiore di 4?", "q2": "Passando al secondo controllo, 4 è maggiore o uguale a 4?"}}, {"id": "u1_1_l4_q3", "type": "choice", "prompt": "Nel ciclo a due estremi (modello Casse OII 2026), quando si ferma 'while L < R'?", "visual": {"kind": "code", "lines": ["L ← 0;  R ← 5", "while L < R do", "    (L sale di 1  oppure  R scende di 1)", "end while"]}, "options": ["Appena L e R si incontrano (L == R)", "Quando L vale 0", "Un giro dopo che L ha superato R", "Non termina mai"], "answer": 0, "explain": "A ogni giro L e R si avvicinano di 1: appena diventano uguali (L == R), L < R è falsa e il ciclo termina.", "sos": {"focus": "Condizione di arresto con due indici L e R.", "q1": "Se la distanza tra L e R scende di 1 a ogni passo, passeranno per forza dal punto in cui valgono uguale?", "q2": "Quando L è uguale a R, la frase 'L < R' è vera o falsa?"}}, {"id": "u1_1_l4_q4", "type": "choice", "prompt": "Partendo da L = 0 e R = 5 nello stesso ciclo, quanti giri vengono eseguiti in totale?", "visual": {"kind": "blocks", "items": [{"color": "purple", "text": "L = 0  → ... ←  R = 5   (distanza iniziale = 5)"}]}, "options": ["4 giri", "5 giri", "6 giri", "3 giri"], "answer": 1, "explain": "La distanza R - L parte da 5 e cala esattamente di 1 a ogni giro: servono 5 giri per arrivare a distanza 0!", "sos": {"focus": "Contare i giri tramite la distanza R - L (invariante di passo).", "q1": "Quanto vale la distanza R - L all'inizio (5 - 0)?", "q2": "Se a ogni giro o L sale di 1 o R scende di 1, di quanto si accorcia la distanza a ogni giro?"}}, {"id": "u1_1_l4_q5", "type": "choice", "prompt": "Parti da x = 0. A ogni passo: x ← x + 4, e se x == 12 allora x ← 0. Quali valori ha x dopo i passi 1, 2, 3, 4?", "visual": {"kind": "code", "lines": ["x ← x + 4", "if x == 12 then x ← 0"]}, "options": ["4, 8, 0, 4", "4, 8, 12, 0", "0, 4, 8, 12", "4, 8, 12, 16"], "answer": 0, "explain": "Passo 1: 4. Passo 2: 8. Passo 3: tocca 12 e diventa subito 0! Passo 4: riparte da 4.", "sos": {"focus": "Individuare il periodo di ripetizione su piccoli passi (.1).", "q1": "Alla fine del passo 3, dopo aver fatto l'if, x resta 12 o diventa 0?", "q2": "Quindi ogni quanti passi la sequenza si ripete identica?"}}, {"id": "u1_1_l4_q6", "type": "choice", "prompt": "[Salto alla .2!] Con la stessa regola (ciclo 4, 8, 0 ogni 3 passi), quanto vale x dopo 301 passi?", "visual": {"kind": "blocks", "items": [{"color": "orange", "text": "Ciclo lungo 3: [ 4, 8, 0 ]   •   Passo 301 = 3 × 100 + 1"}]}, "options": ["0", "4", "8", "12"], "answer": 1, "explain": "300 è multiplo di 3 (lì x = 0). Il passo 301 ha resto 1 (301 % 3 = 1), quindi vale come il 1° passo: 4!", "sos": {"focus": "Risolvere N grande usando il periodo trovato nella domanda .1.", "q1": "Qual è il multiplo di 3 vicinissimo a 301?", "q2": "Se al passo 300 sei a fine ciclo (0), dove ti trovi un solo passo dopo?"}}, {"id": "u1_1_l4_q7", "type": "choice", "prompt": "Quanto vale s alla fine? (Occhio sia alla parentesi tonda sia al resto!)", "visual": {"kind": "code", "lines": ["s ← 0", "for i in [1...4) do", "    if i % 2 == 1 then s ← s + 10", "    else s ← s - 3", "end for"]}, "options": ["14", "17", "7", "24"], "answer": 1, "explain": "i va in [1...4) quindi assume solo 1, 2, 3! Per 1 (+10), per 2 (-3 → 7), per 3 (+10 → 17).", "sos": {"focus": "Evitare l'errore di bordo combinato con pari/dispari.", "q1": "Il numero 4 entra nel ciclo [1...4) oppure è escluso?", "q2": "Tra i valori che entrano davvero, quanti sono dispari (+10) e quanti pari (-3)?"}}, {"id": "u1_1_l4_q8", "type": "number", "prompt": "[Simulazione .1] Con quante carote termini dopo la 5ª aiuola?", "visual": {"kind": "code", "lines": ["carote ← 0", "for i in [1...5] do", "    carote ← carote + 4", "    if carote > 9 then carote ← carote - 3", "end for"]}, "answer": 11, "explain": "G1: 4. G2: 8. G3: 8+4=12 (>9 → 9). G4: 9+4=13 (>9 → 10). G5: 10+4=14 (>9 → 11).", "sos": {"focus": "Simulazione su carta a 5 righe senza saltare passaggi.", "q1": "Alla fine del giro 3 ti trovi con 9 carote (9 > 9 non scatta più, avevi già tolto 3).", "q2": "Da 9 in poi, aggiungere 4 e togliere 3 di quanto fa salire le carote a ogni giro?"}}, {"id": "u1_1_l4_q9", "type": "number", "prompt": "[Simulazione .1] Quanto vale conta alla fine dei due cicli?", "visual": {"kind": "code", "lines": ["conta ← 0", "for i in [4...7) do", "    j ← i", "    while j >= 2 do", "        conta ← conta + 1;  j ← j / 2", "    end while", "end for"]}, "answer": 6, "explain": "i assume 4, 5, 6. Per i=4: j=4,2 (+2). Per i=5: j=5,2 (+2). Per i=6: j=6,3 (+2). Totale: 2 + 2 + 2 = 6!", "sos": {"focus": "Ciclo for esterno [4...7) con dimezzamento while interno (stile OII 2024).", "q1": "Quali tre numeri assume 'i' nell'intervallo [4...7)?", "q2": "Per ciascuno di quei tre numeri, quante volte puoi dimezzarlo restando >= 2?"}}, {"id": "u1_1_l4_q10", "type": "number", "prompt": "[Sfida Boss .2!] Quanto vale c dopo 2027 passi?", "visual": {"kind": "code", "lines": ["c ← 0", "for i in [1...2027] do", "    c ← c + 5", "    if c >= 10 then c ← c - 10", "end for"]}, "answer": 5, "explain": "Passo 1: 5. Passo 2: 10-10 = 0. Passo 3: 5. Passo 4: 0! Nei passi dispari vale sempre 5, e 2027 è dispari!", "sos": {"focus": "Trovare il pattern sui primi 4 passi per risolvere istantaneamente N = 2027.", "q1": "Calcola su carta quanto vale c dopo il passo 1, 2, 3 e 4.", "q2": "Cosa noti su tutti i passi dispari rispetto ai passi pari? E 2027 è pari o dispari?"}}]}};
+    const GAS_SCRIPT_SOURCE = "// ============================================================================\n// OII QUEST - PONTE CLOUD GOOGLE FOGLI (Apps Script - Codice.gs)\n// ============================================================================\n// 1. Incolla questo codice in Estensioni -> Apps Script dentro un Foglio Google.\n// 2. Premi Salva, poi Esegui il deployment -> Nuovo deployment -> App web.\n// 3. Imposta \"Esegui come: Io\" e \"Chi ha accesso: Chiunque\", poi copia l'URL /exec.\n\nfunction ensureSheets_(ss) {\n  var p = ss.getSheetByName('Progressi');\n  if (!p) {\n    p = ss.insertSheet('Progressi');\n    p.appendRow(['PIN_Key', 'XP', 'Slancio_Attuale', 'Lezioni_Completate_Count', 'Errori_Da_Ripassare_Count', 'Ultimo_Sync', 'JSON_Stato']);\n    p.setFrozenRows(1);\n  }\n  var c = ss.getSheetByName('Catalogo_Lezioni');\n  if (!c) {\n    c = ss.insertSheet('Catalogo_Lezioni');\n    c.appendRow(['Unit_ID', 'Titolo_Unita', 'Aggiornato_Il', 'JSON_Unita']);\n    c.setFrozenRows(1);\n  }\n  return { progressi: p, catalogo: c };\n}\n\nfunction readCatalog_(catSheet) {\n  var lastRow = catSheet.getLastRow();\n  var units = {};\n  if (lastRow < 2) return units;\n  var rows = catSheet.getRange(2, 1, lastRow - 1, 4).getValues();\n  for (var i = 0; i < rows.length; i++) {\n    var uid = String(rows[i][0] || '').trim();\n    var raw = String(rows[i][3] || '').trim();\n    if (uid && raw) {\n      try { units[uid] = JSON.parse(raw); } catch (err) {}\n    }\n  }\n  return units;\n}\n\nfunction jsonOut_(obj) {\n  return ContentService.createTextOutput(JSON.stringify(obj))\n    .setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction doGet(e) {\n  try {\n    var pin = (e && e.parameter && e.parameter.pin) ? String(e.parameter.pin).trim() : '';\n    if (!pin) return jsonOut_({ ok: false, error: 'PIN mancante' });\n\n    var ss = SpreadsheetApp.getActiveSpreadsheet();\n    var sheets = ensureSheets_(ss);\n    var pSheet = sheets.progressi;\n    var catalog = readCatalog_(sheets.catalogo);\n\n    var lastRow = pSheet.getLastRow();\n    var savedState = null;\n    if (lastRow >= 2) {\n      var data = pSheet.getRange(2, 1, lastRow - 1, 7).getValues();\n      for (var i = 0; i < data.length; i++) {\n        if (String(data[i][0]).trim() === pin) {\n          try { savedState = JSON.parse(String(data[i][6] || '{}')); } catch (err) {}\n          break;\n        }\n      }\n    }\n    return jsonOut_({ ok: true, state: savedState, catalog: catalog, serverTime: new Date().toISOString() });\n  } catch (err) {\n    return jsonOut_({ ok: false, error: String(err) });\n  }\n}\n\nfunction doPost(e) {\n  try {\n    var body = JSON.parse(e.postData.contents || '{}');\n    var pin = String(body.pin || '').trim();\n    if (!pin) return jsonOut_({ ok: false, error: 'PIN mancante' });\n\n    var ss = SpreadsheetApp.getActiveSpreadsheet();\n    var sheets = ensureSheets_(ss);\n    var pSheet = sheets.progressi;\n    var cSheet = sheets.catalogo;\n\n    // Se il client invia anche nuove Unita sbloccate, salvale in Catalogo_Lezioni\n    if (body.uploadUnit && body.uploadUnit.unitId && body.uploadUnit.lessons) {\n      var uId = String(body.uploadUnit.unitId).trim();\n      var uTitle = String(body.uploadUnit.title || uId);\n      var uJson = JSON.stringify(body.uploadUnit.lessons);\n      var cLast = cSheet.getLastRow();\n      var foundUnitRow = -1;\n      if (cLast >= 2) {\n        var cRows = cSheet.getRange(2, 1, cLast - 1, 1).getValues();\n        for (var j = 0; j < cRows.length; j++) {\n          if (String(cRows[j][0]).trim() === uId) { foundUnitRow = j + 2; break; }\n        }\n      }\n      var nowStr = new Date().toLocaleString('it-IT');\n      if (foundUnitRow > 0) {\n        cSheet.getRange(foundUnitRow, 1, 1, 4).setValues([[uId, uTitle, nowStr, uJson]]);\n      } else {\n        cSheet.appendRow([uId, uTitle, nowStr, uJson]);\n      }\n    }\n\n    if (body.state) {\n      var st = body.state;\n      var xp = Number(st.xp || 0);\n      var streak = Number(body.computedStreak || 0);\n      var doneCount = Object.keys(st.completed || {}).length;\n      var errCount = (st.mistakes || []).length;\n      var nowIso = new Date().toLocaleString('it-IT');\n      var rawState = JSON.stringify(st);\n\n      var pLast = pSheet.getLastRow();\n      var targetRow = -1;\n      if (pLast >= 2) {\n        var pRows = pSheet.getRange(2, 1, pLast - 1, 1).getValues();\n        for (var k = 0; k < pRows.length; k++) {\n          if (String(pRows[k][0]).trim() === pin) { targetRow = k + 2; break; }\n        }\n      }\n      var rowVals = [[pin, xp, streak, doneCount, errCount, nowIso, rawState]];\n      if (targetRow > 0) {\n        pSheet.getRange(targetRow, 1, 1, 7).setValues(rowVals);\n      } else {\n        pSheet.appendRow(rowVals[0]);\n      }\n    }\n\n    return jsonOut_({ ok: true, catalog: readCatalog_(cSheet), savedAt: new Date().toISOString() });\n  } catch (err) {\n    return jsonOut_({ ok: false, error: String(err) });\n  }\n}\n";
+
+    const STORAGE_KEY = 'oii_quest_pwa_state_v2';
+    const CLOUD_CFG_KEY = 'oii_quest_pwa_cloud_v2';
+
+    let state = {
+      xp: 0,
+      sound: true,
+      historyDates: [],
+      completed: {},   // lessonId -> { stars: 1..3, bestAcc: 0..100 }
+      mistakes: [],    // array of question IDs
+      customUnits: {}  // lessonId -> lesson object
+    };
+
+    let cloudCfg = {
+      url: '',
+      pin: '',
+      lastSync: ''
+    };
+
+    // =========================================================================
+    // RETRO 8-BIT CHIPTUNE SYNTHESIZER (Web Audio API)
+    // =========================================================================
+    let audioCtx = null;
+    function getAudio() {
+      if (!state.sound) return null;
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, startOffset, duration, type = 'square', gainVal = 0.07) {
+      const ctx = getAudio();
+      if (!ctx) return;
+      const now = ctx.currentTime + startOffset;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(gainVal, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + duration + 0.01);
+    }
+
+    function sfxTap() { playTone(580, 0, 0.045, 'square', 0.05); }
+    function sfxCorrect() {
+      playTone(523.25, 0.00, 0.07, 'square', 0.07);
+      playTone(659.25, 0.06, 0.07, 'square', 0.07);
+      playTone(783.99, 0.12, 0.08, 'square', 0.07);
+      playTone(1046.5, 0.19, 0.16, 'square', 0.08);
+    }
+    function sfxWrong() {
+      playTone(220, 0.00, 0.11, 'sawtooth', 0.08);
+      playTone(164.81, 0.11, 0.20, 'sawtooth', 0.08);
+    }
+    function sfxRecharge() {
+      [392, 493.88, 587.33, 783.99].forEach((f, idx) => playTone(f, idx * 0.065, 0.12, 'triangle', 0.1));
+    }
+    function sfxVictory() {
+      const notes = [
+        [523.25, 0.00, 0.10],
+        [659.25, 0.11, 0.10],
+        [783.99, 0.22, 0.10],
+        [1046.5, 0.33, 0.18],
+        [783.99, 0.53, 0.10],
+        [1046.5, 0.65, 0.28]
+      ];
+      notes.forEach(([f, t, d]) => playTone(f, t, d, 'square', 0.08));
+    }
+
+    // =========================================================================
+    // CALENDARIO FESTIVITA ITALIANE & MOTORE SLANCIO (1G CUSCINETTO + FESTE)
+    // =========================================================================
+    function toLocalISO(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    function parseISO(iso) {
+      const [y, m, d] = iso.split('-').map(Number);
+      return new Date(y, m - 1, d, 12, 0, 0);
+    }
+
+    function getEasterSunday(year) {
+      const a = year % 19;
+      const b = Math.floor(year / 100);
+      const c = year % 100;
+      const d = Math.floor(b / 4);
+      const e = b % 4;
+      const f = Math.floor((b + 8) / 25);
+      const g = Math.floor((b - f + 1) / 3);
+      const h = (19 * a + b - d - g + 15) % 30;
+      const i = Math.floor(c / 4);
+      const k = c % 4;
+      const l = (32 + 2 * e + 2 * i - h - k) % 7;
+      const m = Math.floor((a + 11 * h + 22 * l) / 451);
+      const month = Math.floor((h + l - 7 * m + 114) / 31);
+      const day = ((h + l - 7 * m + 114) % 31) + 1;
+      return new Date(year, month - 1, day, 12, 0, 0);
+    }
+
+    function getHolidayReason(dateObj) {
+      if (dateObj.getDay() === 0) return 'Domenica';
+      const md = String(dateObj.getMonth() + 1).padStart(2, '0') + '-' + String(dateObj.getDate()).padStart(2, '0');
+      const fixed = {
+        '01-01': 'Capodanno',
+        '01-06': 'Epifania',
+        '04-25': 'Liberazione',
+        '05-01': 'Festa del Lavoro',
+        '06-02': 'Festa della Repubblica',
+        '08-15': 'Ferragosto',
+        '11-01': 'Ognissanti',
+        '12-08': 'Immacolata',
+        '12-24': 'Vigilia di Natale',
+        '12-25': 'Natale',
+        '12-26': 'Santo Stefano',
+        '12-31': 'San Silvestro'
+      };
+      if (fixed[md]) return fixed[md];
+
+      const easter = getEasterSunday(dateObj.getFullYear());
+      const pasquetta = new Date(easter);
+      pasquetta.setDate(easter.getDate() + 1);
+      const iso = toLocalISO(dateObj);
+      if (iso === toLocalISO(easter)) return 'Pasqua';
+      if (iso === toLocalISO(pasquetta)) return 'Pasquetta';
+      return null;
+    }
+
+    function computeStreakInfo() {
+      const trainedSet = new Set(state.historyDates || []);
+      const today = new Date();
+      today.setHours(12, 0, 0, 0);
+      const todayIso = toLocalISO(today);
+      const todayHoliday = getHolidayReason(today);
+      const trainedToday = trainedSet.has(todayIso);
+
+      let streak = 0;
+      let unprotectedMissedInARow = 0;
+      let bufferDates = new Set();
+
+      if (trainedSet.size > 0) {
+        let cursor = new Date(today);
+        let pendingBufferIso = null;
+
+        for (let step = 0; step < 800; step++) {
+          const iso = toLocalISO(cursor);
+          if (trainedSet.has(iso)) {
+            streak += 1;
+            if (pendingBufferIso) {
+              bufferDates.add(pendingBufferIso);
+              pendingBufferIso = null;
+            }
+            unprotectedMissedInARow = 0;
+          } else if (iso === todayIso) {
+            // La giornata di oggi e ancora aperta
+          } else if (getHolidayReason(cursor)) {
+            // Domenica o giorno di festa: sempre congelato!
+          } else {
+            unprotectedMissedInARow += 1;
+            if (unprotectedMissedInARow === 1) {
+              pendingBufferIso = iso;
+            } else {
+              // Saltati 2 giorni feriali consecutivi non festivi: la catena si ferma qui
+              break;
+            }
+          }
+          cursor.setDate(cursor.getDate() - 1);
+        }
+
+        // Se non ti sei ancora allenato oggi ma ieri era il tuo 1 giorno cuscinetto e lo slancio > 0, segna ieri come scudo attivo
+        if (streak > 0 && pendingBufferIso) {
+          bufferDates.add(pendingBufferIso);
+        }
+      }
+
+      return {
+        streak,
+        trainedToday,
+        todayHoliday,
+        bufferDates,
+        trainedSet
+      };
+    }
+
+    // =========================================================================
+    // STORAGE & MERGE LOGIC
+    // =========================================================================
+    function getAllLessonsMap() {
+      return Object.assign({}, BUILTIN_LESSONS, state.customUnits || {});
+    }
+
+    function findQuestionById(qid) {
+      const map = getAllLessonsMap();
+      for (const lid of Object.keys(map)) {
+        const qs = map[lid].questions || [];
+        for (const q of qs) {
+          if (q.id === qid) return q;
+        }
+      }
+      return null;
+    }
+
+    function loadLocal() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = Object.assign(state, parsed);
+        }
+        const cfgRaw = localStorage.getItem(CLOUD_CFG_KEY);
+        if (cfgRaw) {
+          cloudCfg = Object.assign(cloudCfg, JSON.parse(cfgRaw));
+        }
+      } catch (e) {}
+    }
+
+    function saveLocal() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        localStorage.setItem(CLOUD_CFG_KEY, JSON.stringify(cloudCfg));
+      } catch (e) {}
+      renderHeader();
+    }
+
+    function mergeRemoteState(remoteState, remoteCatalog) {
+      if (remoteCatalog && typeof remoteCatalog === 'object') {
+        for (const uid of Object.keys(remoteCatalog)) {
+          const unitLessons = remoteCatalog[uid];
+          if (unitLessons && typeof unitLessons === 'object') {
+            state.customUnits = Object.assign({}, state.customUnits || {}, unitLessons);
+          }
+        }
+      }
+      if (!remoteState || typeof remoteState !== 'object') return;
+
+      state.xp = Math.max(Number(state.xp || 0), Number(remoteState.xp || 0));
+
+      const datesUnion = new Set([...(state.historyDates || []), ...(remoteState.historyDates || [])]);
+      state.historyDates = Array.from(datesUnion).sort();
+
+      const mergedCompleted = Object.assign({}, remoteState.completed || {});
+      for (const [lid, locVal] of Object.entries(state.completed || {})) {
+        if (!mergedCompleted[lid]) {
+          mergedCompleted[lid] = locVal;
+        } else {
+          mergedCompleted[lid] = {
+            stars: Math.max(locVal.stars || 1, mergedCompleted[lid].stars || 1),
+            bestAcc: Math.max(locVal.bestAcc || 0, mergedCompleted[lid].bestAcc || 0)
+          };
+        }
+      }
+      state.completed = mergedCompleted;
+
+      const mistakesUnion = new Set([...(state.mistakes || []), ...(remoteState.mistakes || [])]);
+      state.mistakes = Array.from(mistakesUnion).filter((id) => !!findQuestionById(id));
+    }
+
+    // =========================================================================
+    // RENDER HOME & HEADER
+    // =========================================================================
+    function renderHeader() {
+      const info = computeStreakInfo();
+      const btnStreak = document.getElementById('btnStreak');
+      document.getElementById('streakVal').textContent = info.streak;
+      document.getElementById('xpVal').textContent = state.xp;
+      document.getElementById('btnSound').textContent = state.sound ? '🔊' : '🔇';
+
+      if (!info.trainedToday && info.todayHoliday) {
+        document.getElementById('streakIcon').textContent = '❄️';
+        btnStreak.classList.add('frozen');
+      } else {
+        document.getElementById('streakIcon').textContent = '🔥';
+        btnStreak.classList.remove('frozen');
+      }
+
+      const dot = document.getElementById('cloudDot');
+      dot.className = 'cloud-dot' + (cloudCfg.url && cloudCfg.pin ? ' ok' : '');
+    }
+
+    function isLessonUnlocked(unitIdx, lessonIdx) {
+      const allLessons = getAllLessonsMap();
+      const unit = ROADMAP[unitIdx];
+      const lessonMeta = unit.lessons[lessonIdx];
+      if (!allLessons[lessonMeta.id]) return false;
+      if (unitIdx === 0 && lessonIdx === 0) return true;
+      if (lessonIdx > 0) {
+        const prevId = unit.lessons[lessonIdx - 1].id;
+        return !!state.completed[prevId];
+      }
+      const prevUnit = ROADMAP[unitIdx - 1];
+      const lastPrevId = prevUnit.lessons[prevUnit.lessons.length - 1].id;
+      return !!state.completed[lastPrevId];
+    }
+
+    function renderRoadmap() {
+      renderHeader();
+      const allLessons = getAllLessonsMap();
+      const validMistakes = (state.mistakes || []).filter((id) => !!findQuestionById(id));
+      state.mistakes = validMistakes;
+
+      const revBanner = document.getElementById('reviewBanner');
+      if (validMistakes.length > 0) {
+        revBanner.style.display = 'flex';
+        document.getElementById('mistakeCount').textContent = validMistakes.length;
+      } else {
+        revBanner.style.display = 'none';
+      }
+
+      const container = document.getElementById('roadmapContainer');
+      let html = '';
+      let currentHighlighted = false;
+
+      ROADMAP.forEach((unit, uIdx) => {
+        const hasContent = unit.lessons.some((l) => !!allLessons[l.id]);
+        html += `
+          <section class="unit-section">
+            <div class="unit-header ${hasContent ? '' : 'locked-unit'}" style="background:${unit.color}; border-bottom:5px solid ${unit.shadow};">
+              <div>
+                <span class="unit-tag">Tappa ${unit.step} • ${unit.code} • ${unit.domain}</span>
+                <h3>${unit.title}</h3>
+                <p>${unit.subtitle}</p>
+              </div>
+              <div style="font-size:1.7rem;">${hasContent ? '🔓' : '📦'}</div>
+            </div>
+            <div class="nodes-path">
+        `;
+
+        unit.lessons.forEach((les, lIdx) => {
+          const exists = !!allLessons[les.id];
+          const done = state.completed[les.id];
+          const unlocked = isLessonUnlocked(uIdx, lIdx);
+          let pulseClass = '';
+          if (unlocked && !done && !currentHighlighted) {
+            pulseClass = 'current-pulse';
+            currentHighlighted = true;
+          }
+
+          const btnBg = les.boss ? 'var(--purple)' : unit.color;
+          const btnSh = les.boss ? 'var(--purple-dark)' : unit.shadow;
+          const starsHtml = done
+            ? '<div class="stars-row">' + '⭐'.repeat(done.stars) + '☆'.repeat(3 - done.stars) + '</div>'
+            : '';
+
+          html += `
+            <div class="node-wrap">
+              <button class="node-btn ${unlocked ? '' : 'locked'} ${pulseClass}"
+                      style="background:${btnBg}; border-bottom:6px solid ${btnSh}; color:#fff;"
+                      onclick="handleLessonTap('${unit.id}', '${les.id}', ${unlocked}, ${exists})">
+                <span>${unlocked ? les.icon : (exists ? '🔒' : '📦')}</span>
+              </button>
+              <div class="node-label">${les.num}. ${les.title}</div>
+              ${starsHtml}
+            </div>
+          `;
+        });
+
+        html += `</div></section>`;
+      });
+
+      container.innerHTML = html;
+    }
+
+    // =========================================================================
+    // QUIZ ENGINE (10 MICRO-QUESTIONS + ERROR QUEUE + 3 HEARTS + SOS PAPA)
+    // =========================================================================
+    let quiz = null;
+
+    function handleLessonTap(unitId, lessonId, unlocked, exists) {
+      sfxTap();
+      const allLessons = getAllLessonsMap();
+      if (!exists) {
+        showInfoModal(
+          '📦 Unità pronta da sbloccare',
+          `<p>Questa lezione fa parte di <strong>${unitId.toUpperCase().replace('_','.')}</strong>.</p>
+           <p>Appena completi l'unità attuale, chiedi in chat a Gemini: <em>"Generami il pacchetto JSON dell'Unità ${unitId.replace('u','').replace('_','.')}"</em> e incollalo in <strong>☁️ → 3. Unità e Script</strong> (oppure nel Foglio Google) per sbloccarla su tutti i tuoi dispositivi!</p>`
+        );
+        return;
+      }
+      if (!unlocked) {
+        showInfoModal(
+          '🔒 Completa la lezione precedente',
+          '<p>Supera prima il nodo precedente del sentiero per sbloccare questa tappa!</p>'
+        );
+        return;
+      }
+
+      const lesObj = allLessons[lessonId];
+      showInfoModal(
+        `${lesObj.title}`,
+        `<div class="status-note" style="margin-top:0;">💡 <strong>Regola lampo della lezione:</strong><br>${lesObj.tip}</div>
+         <p style="margin:12px 0 0; color:var(--muted); font-size:0.86rem;">10 micro-domande rapide • 3 cuori ricaricabili • tasto SOS Papà sempre disponibile.</p>`,
+        `<button class="btn btn-green" style="width:100%;" onclick="closeModal('infoModal'); startQuiz('${lessonId}', false);">Inizia Lezione (+15 XP)</button>`
+      );
+    }
+
+    function startQuiz(lessonId, isReviewMode) {
+      let pool = [];
+      let tipText = '';
+      if (isReviewMode) {
+        pool = (state.mistakes || []).map(findQuestionById).filter(Boolean).slice(0, 10);
+        tipText = 'Ripassa con calma i concetti che ti avevano bloccato: ogni risposta corretta al primo colpo rimuove la domanda dalla lista errori!';
+      } else {
+        const les = getAllLessonsMap()[lessonId];
+        pool = (les.questions || []).slice();
+        tipText = les.tip || '';
+      }
+      if (!pool.length) return;
+
+      quiz = {
+        lessonId,
+        isReviewMode,
+        tipText,
+        queue: pool.map((q) => ({ q, isRetry: false })),
+        totalInitial: pool.length,
+        completedInitial: 0,
+        firstTryCorrect: 0,
+        seenFirstTry: new Set(),
+        idx: 0,
+        hearts: 3,
+        selectedChoice: null,
+        phase: 'answering' // 'answering' | 'feedback'
+      };
+
+      document.getElementById('quizScreen').classList.add('active');
+      renderCurrentQuestion();
+    }
+
+    function highlightPseudocode(line) {
+      let esc = line
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+      esc = esc.replace(/\b(for|in|do|end for|while|end while|if|then|else|end if|variable|integer|and|or|not|return|function)\b/g, '<span class="kw">$1</span>');
+      esc = esc.replace(/(←|!=|==|&lt;=|&gt;=|%)/g, '<span class="op">$1</span>');
+      esc = esc.replace(/\b(\d+)\b/g, '<span class="num">$1</span>');
+      return esc;
+    }
+
+    function renderVisual(vis) {
+      if (!vis) return '';
+      if (vis.kind === 'code') {
+        const htmlLines = (vis.lines || []).map(highlightPseudocode).join('\n');
+        return `<div class="visual-card"><pre class="code-box">${htmlLines}</pre></div>`;
+      }
+      if (vis.kind === 'blocks') {
+        const items = (vis.items || []).map((it) => {
+          const safe = it.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          return `<div class="oii-blk ${it.color}">${safe}</div>`;
+        }).join('');
+        return `<div class="visual-card"><div class="oii-blocks">${items}</div></div>`;
+      }
+      if (vis.kind === 'svg_range') {
+        const cells = vis.nums.map((n, i) => {
+          const inc = vis.included.includes(n);
+          const x = 36 + i * 56;
+          return `
+            <circle cx="${x}" cy="36" r="17" fill="${inc ? '#58CC02' : 'transparent'}" stroke="${inc ? '#58CC02' : '#FF4B4B'}" stroke-width="3" stroke-dasharray="${inc ? 'none' : '4 3'}"/>
+            <text x="${x}" y="42" text-anchor="middle" fill="${inc ? '#0B1900' : '#FDA4AF'}" font-weight="900" font-size="15">${n}</text>
+          `;
+        }).join('');
+        return `
+          <div class="visual-card" style="text-align:center;">
+            <div style="font-family:monospace; color:#7DD3FC; font-weight:800; margin-bottom:6px;">${vis.label}</div>
+            <svg viewBox="0 0 300 68" style="max-width:300px; width:100%; height:auto;">
+              <line x1="20" y1="36" x2="280" y2="36" stroke="#2F4652" stroke-width="3"/>
+              ${cells}
+            </svg>
+          </div>`;
+      }
+      if (vis.kind === 'svg_peak') {
+        return `
+          <div class="visual-card" style="text-align:center;">
+            <div style="font-family:monospace; color:#7DD3FC; font-weight:800; margin-bottom:6px;">${vis.cond}</div>
+            <svg viewBox="0 0 260 85" style="max-width:260px; width:100%; height:auto;">
+              <polyline points="45,62 130,22 215,46" fill="none" stroke="#58CC02" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="45" cy="62" r="16" fill="#22363F" stroke="#2F4652" stroke-width="3"/>
+              <text x="45" y="67" text-anchor="middle" fill="#F1F7F9" font-weight="800" font-size="14">${vis.vals[0]}</text>
+              <circle cx="130" cy="22" r="18" fill="#58CC02"/>
+              <text x="130" y="28" text-anchor="middle" fill="#0B1900" font-weight="900" font-size="15">${vis.vals[1]}</text>
+              <circle cx="215" cy="46" r="16" fill="#22363F" stroke="#2F4652" stroke-width="3"/>
+              <text x="215" y="51" text-anchor="middle" fill="#F1F7F9" font-weight="800" font-size="14">${vis.vals[2]}</text>
+            </svg>
+          </div>`;
+      }
+      return '';
+    }
+
+    function renderCurrentQuestion() {
+      if (!quiz) return;
+      const item = quiz.queue[quiz.idx];
+      const q = item.q;
+      quiz.phase = 'answering';
+      quiz.selectedChoice = null;
+
+      const pct = Math.round((quiz.completedInitial / quiz.totalInitial) * 100);
+      document.getElementById('quizProgress').style.width = pct + '%';
+      document.getElementById('heartsVal').textContent = quiz.hearts;
+
+      const footer = document.getElementById('quizFooter');
+      footer.className = 'quiz-footer';
+      document.getElementById('feedbackArea').style.display = 'none';
+
+      const actBtn = document.getElementById('btnQuizAction');
+      actBtn.className = 'btn btn-green';
+      actBtn.textContent = 'Controlla';
+      actBtn.disabled = true;
+
+      let inputHtml = '';
+      if (q.type === 'choice') {
+        inputHtml = '<div class="options-list">' + q.options.map((opt, idx) => {
+          const safeOpt = opt.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          return `
+            <button class="opt-btn" id="optBtn_${idx}" onclick="selectOption(${idx})">
+              <span class="opt-key">${idx + 1}</span>
+              <span>${safeOpt}</span>
+            </button>
+          `;
+        }).join('') + '</div>';
+      } else {
+        inputHtml = `
+          <div class="num-input-wrap">
+            <input type="text" inputmode="numeric" pattern="-?[0-9]*" class="num-field" id="numInput" placeholder="Scrivi il numero..." oninput="onNumInput()">
+            <div class="quick-pad">
+              ${[0,1,2,3,4,5,6,7,8,9,'-','⌫'].map((k) => `<button type="button" class="pad-key" onclick="tapPad('${k}')">${k}</button>`).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      const badgeLabel = item.isRetry
+        ? '<span class="q-badge retry">🔄 Ripasso Errore</span>'
+        : `<span class="q-badge">${q.type === 'number' ? '⌨️ Risposta Numerica' : `Domanda ${Math.min(quiz.completedInitial + 1, quiz.totalInitial)}/${quiz.totalInitial}`}</span>`;
+
+      document.getElementById('quizBody').innerHTML = `
+        <div class="q-meta">
+          ${badgeLabel}
+          <button class="sos-btn" onclick="openSosPapa()">🆘 SOS Papà</button>
+        </div>
+        <div class="q-prompt">${q.prompt}</div>
+        ${renderVisual(q.visual)}
+        ${inputHtml}
+      `;
+
+      if (q.type === 'number') {
+        setTimeout(() => {
+          const el = document.getElementById('numInput');
+          if (el && window.innerWidth > 768) el.focus();
+        }, 60);
+      }
+    }
+
+    function selectOption(idx) {
+      if (!quiz || quiz.phase !== 'answering') return;
+      sfxTap();
+      quiz.selectedChoice = idx;
+      const q = quiz.queue[quiz.idx].q;
+      q.options.forEach((_, i) => {
+        const b = document.getElementById('optBtn_' + i);
+        if (b) b.classList.toggle('selected', i === idx);
+      });
+      document.getElementById('btnQuizAction').disabled = false;
+    }
+
+    function onNumInput() {
+      if (!quiz || quiz.phase !== 'answering') return;
+      const val = document.getElementById('numInput').value.trim();
+      document.getElementById('btnQuizAction').disabled = (val === '' || val === '-');
+    }
+
+    function tapPad(key) {
+      if (!quiz || quiz.phase !== 'answering') return;
+      sfxTap();
+      const inp = document.getElementById('numInput');
+      if (!inp) return;
+      if (key === '⌫') {
+        inp.value = inp.value.slice(0, -1);
+      } else if (key === '-') {
+        inp.value = inp.value.startsWith('-') ? inp.value.slice(1) : '-' + inp.value;
+      } else {
+        if (inp.value.length < 9) inp.value += String(key);
+      }
+      onNumInput();
+    }
+
+    function checkCurrentAnswer() {
+      if (!quiz || quiz.phase !== 'answering') return;
+      const item = quiz.queue[quiz.idx];
+      const q = item.q;
+      let isCorrect = false;
+
+      if (q.type === 'choice') {
+        isCorrect = (quiz.selectedChoice === q.answer);
+        q.options.forEach((_, i) => {
+          const b = document.getElementById('optBtn_' + i);
+          if (!b) return;
+          b.disabled = true;
+          if (i === q.answer) b.classList.add('correct');
+          else if (i === quiz.selectedChoice && !isCorrect) b.classList.add('wrong');
+        });
+      } else {
+        const inp = document.getElementById('numInput');
+        const userNum = Number(inp.value.trim());
+        isCorrect = (!Number.isNaN(userNum) && userNum === Number(q.answer));
+        inp.disabled = true;
+        inp.style.borderColor = isCorrect ? 'var(--green)' : 'var(--red)';
+      }
+
+      const firstTimeSeeing = !quiz.seenFirstTry.has(q.id);
+      quiz.seenFirstTry.add(q.id);
+
+      quiz.phase = 'feedback';
+      const footer = document.getElementById('quizFooter');
+      const fbArea = document.getElementById('feedbackArea');
+      const fbTitle = document.getElementById('fbTitle');
+      const fbExplain = document.getElementById('fbExplain');
+      const actBtn = document.getElementById('btnQuizAction');
+
+      fbArea.style.display = 'block';
+
+      if (isCorrect) {
+        sfxCorrect();
+        if (firstTimeSeeing) {
+          quiz.firstTryCorrect += 1;
+          // Rimuovi dalla banca errori se risolta al primo colpo!
+          state.mistakes = (state.mistakes || []).filter((id) => id !== q.id);
+        }
+        quiz.completedInitial = Math.min(quiz.totalInitial, quiz.completedInitial + (item.isRetry ? 0 : 1));
+        document.getElementById('quizProgress').style.width = Math.round((quiz.completedInitial / quiz.totalInitial) * 100) + '%';
+
+        footer.className = 'quiz-footer fb-ok';
+        fbTitle.innerHTML = '✅ Esatto!';
+        fbExplain.textContent = q.explain;
+        actBtn.className = 'btn btn-green';
+        actBtn.textContent = 'Continua';
+        actBtn.disabled = false;
+      } else {
+        sfxWrong();
+        quiz.hearts = Math.max(0, quiz.hearts - 1);
+        document.getElementById('heartsVal').textContent = quiz.hearts;
+
+        if (!state.mistakes.includes(q.id)) {
+          state.mistakes.push(q.id);
+        }
+        // Rimetti in coda a fine lezione finche non viene capita!
+        if (!item.isRetry) {
+          quiz.completedInitial = Math.min(quiz.totalInitial, quiz.completedInitial + 1);
+        }
+        quiz.queue.push({ q, isRetry: true });
+
+        footer.className = 'quiz-footer fb-err';
+        const rightLabel = q.type === 'choice' ? q.options[q.answer] : q.answer;
+        fbTitle.innerHTML = `❌ Risposta corretta: ${rightLabel}`;
+        fbExplain.textContent = q.explain;
+        actBtn.className = 'btn btn-red';
+        actBtn.textContent = quiz.hearts === 0 ? '⚡ Ricarica 3 Cuori' : 'Ho capito, continua';
+        actBtn.disabled = false;
+      }
+      saveLocal();
+    }
+
+    function advanceQuiz() {
+      if (!quiz) return;
+      if (quiz.hearts === 0) {
+        showInfoModal(
+          '⚡ Ricarica Rapida Cuori',
+          `<p>Hai finito i 3 cuori, ma in <strong>OII Quest</strong> non perdi i progressi della lezione!</p>
+           <div class="status-note">💡 <strong>Ripassa la regola chiave:</strong><br>${quiz.tipText}</div>`,
+          `<button class="btn btn-green" style="width:100%;" onclick="rechargeHeartsNow()">Ricarica ❤️❤️❤️ e Prosegui</button>`
+        );
+        return;
+      }
+
+      quiz.idx += 1;
+      if (quiz.idx >= quiz.queue.length) {
+        finishQuizVictory();
+      } else {
+        renderCurrentQuestion();
+      }
+    }
+
+    function rechargeHeartsNow() {
+      if (!quiz) return;
+      sfxRecharge();
+      quiz.hearts = 3;
+      document.getElementById('heartsVal').textContent = 3;
+      closeModal('infoModal');
+      quiz.idx += 1;
+      if (quiz.idx >= quiz.queue.length) {
+        finishQuizVictory();
+      } else {
+        renderCurrentQuestion();
+      }
+    }
+
+    function openSosPapa() {
+      if (!quiz) return;
+      sfxTap();
+      const q = quiz.queue[quiz.idx].q;
+      const sos = q.sos || { focus: 'Traccia con calma le variabili su carta.', q1: 'Quali sono i valori iniziali?', q2: 'Cosa cambia al primo passo?' };
+      showInfoModal(
+        '🆘 Scheda SOS per Papà (Zero Spoiler)',
+        `<p style="color:var(--muted); margin-top:0;">Mostra questa scheda a tuo padre: non contiene la soluzione finale, ma due domande guida per sbloccarvi insieme!</p>
+         <div class="status-note"><strong>🎯 Concetto OII:</strong> ${sos.focus}</div>
+         <div class="status-note"><strong>1️⃣ Prima domanda guida:</strong><br>${sos.q1}</div>
+         <div class="status-note"><strong>2️⃣ Seconda domanda guida:</strong><br>${sos.q2}</div>`
+      );
+    }
+
+    function finishQuizVictory() {
+      sfxVictory();
+      const acc = Math.round((quiz.firstTryCorrect / quiz.totalInitial) * 100);
+      const stars = acc >= 90 ? 3 : (acc >= 70 ? 2 : 1);
+      const earnedXp = (quiz.isReviewMode ? 10 : 15) + stars * 5;
+
+      state.xp += earnedXp;
+      const todayIso = toLocalISO(new Date());
+      if (!state.historyDates.includes(todayIso)) {
+        state.historyDates.push(todayIso);
+        state.historyDates.sort();
+      }
+
+      if (!quiz.isReviewMode && quiz.lessonId) {
+        const prev = state.completed[quiz.lessonId] || { stars: 0, bestAcc: 0 };
+        state.completed[quiz.lessonId] = {
+          stars: Math.max(prev.stars, stars),
+          bestAcc: Math.max(prev.bestAcc, acc)
+        };
+      }
+
+      saveLocal();
+      renderRoadmap();
+
+      // Auto-sync in background se il Foglio Google e collegato
+      if (cloudCfg.url && cloudCfg.pin) {
+        pushToCloudSilent();
+      }
+
+      const streakInfo = computeStreakInfo();
+      const finishedQuiz = quiz;
+      quiz = null;
+      document.getElementById('quizScreen').classList.remove('active');
+
+      showInfoModal(
+        '🏆 Lezione Completata!',
+        `<div class="victory-card">
+           <div style="font-size:2.3rem; letter-spacing:6px;">${'⭐'.repeat(stars)}${'☆'.repeat(3 - stars)}</div>
+           <div class="victory-stats">
+             <div class="v-stat"><span class="val" style="color:var(--gold);">+${earnedXp}</span><span class="lbl">XP Guadagnati</span></div>
+             <div class="v-stat"><span class="val" style="color:var(--green);">${acc}%</span><span class="lbl">Precisione 1° colpo</span></div>
+             <div class="v-stat"><span class="val" style="color:var(--orange);">🔥 ${streakInfo.streak}</span><span class="lbl">Slancio Attivo</span></div>
+           </div>
+           <div class="status-note" style="text-align:left; font-family:monospace; font-size:0.78rem;">${buildChatStateString()}</div>
+         </div>`,
+        `<button class="btn btn-green" style="width:100%;" onclick="closeModal('infoModal')">Continua sul Sentiero</button>`
+      );
+    }
+
+    // =========================================================================
+    // MODALS, STREAK CALENDAR & CLOUD SYNC (ANTI-CORS APPS SCRIPT)
+    // =========================================================================
+    function showInfoModal(title, bodyHtml, actionsHtml = '') {
+      document.getElementById('infoModalTitle').textContent = title;
+      document.getElementById('infoModalBody').innerHTML = bodyHtml;
+      document.getElementById('infoModalActions').innerHTML = actionsHtml;
+      document.getElementById('infoModal').classList.add('open');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    function openStreakModal() {
+      sfxTap();
+      const info = computeStreakInfo();
+      const badge = document.getElementById('streakTodayBadge');
+      if (info.trainedToday) {
+        badge.innerHTML = `🔥 <strong>Allenamento di oggi completato!</strong> Slancio attuale: <strong>${info.streak}</strong> ${info.streak === 1 ? 'giorno' : 'giorni'}.`;
+      } else if (info.todayHoliday) {
+        badge.innerHTML = `❄️ <strong>Oggi è ${info.todayHoliday}:</strong> lo slancio (${info.streak}) è congelato in automatico, ma se fai una lezione sali comunque a <strong>${info.streak + 1}</strong>!`;
+      } else {
+        badge.innerHTML = `⚡ Completa una micro-lezione oggi per portare lo slancio a <strong>${info.streak + 1}</strong>!`;
+      }
+
+      const dayNames = ['Dom', 'Lun', 'Mar', 'Mer', 'Gio', 'Ven', 'Sab'];
+      const grid = document.getElementById('weekGrid');
+      let cells = '';
+      for (let offset = 6; offset >= 0; offset--) {
+        const d = new Date();
+        d.setHours(12, 0, 0, 0);
+        d.setDate(d.getDate() - offset);
+        const iso = toLocalISO(d);
+        const hol = getHolidayReason(d);
+        const isTrained = info.trainedSet.has(iso);
+        const isBuf = info.bufferDates.has(iso);
+
+        let cls = 'day-cell';
+        let icon = '·';
+        if (isTrained) { cls += ' trained'; icon = '🔥'; }
+        else if (hol) { cls += ' holiday'; icon = '❄️'; }
+        else if (isBuf) { cls += ' buffer'; icon = '🛡️'; }
+
+        cells += `
+          <div class="${cls}" title="${hol || iso}">
+            <div class="day-name">${dayNames[d.getDay()]}</div>
+            <div class="day-icon">${icon}</div>
+            <div class="day-num">${d.getDate()}/${d.getMonth() + 1}</div>
+          </div>
+        `;
+      }
+      grid.innerHTML = cells;
+      document.getElementById('streakModal').classList.add('open');
+    }
+
+    function buildChatStateString() {
+      const info = computeStreakInfo();
+      const doneCount = Object.keys(state.completed || {}).length;
+      return `[Stato OII] Corso Base PWA | Lezioni: ${doneCount}/40 | XP: ${state.xp} | Slancio: ${info.streak} | Errori da ripassare: ${(state.mistakes || []).length}`;
+    }
+
+    function switchCloudTab(n) {
+      sfxTap();
+      [1, 2, 3].forEach((i) => {
+        document.getElementById('cloudTab' + i).style.display = (i === n) ? 'block' : 'none';
+        document.getElementById('tabBtn' + i).classList.toggle('active', i === n);
+      });
+      if (n === 2) {
+        document.getElementById('outChatState').value = buildChatStateString();
+      }
+    }
+
+    function openCloudModal() {
+      sfxTap();
+      document.getElementById('inpGasUrl').value = cloudCfg.url || '';
+      document.getElementById('inpGasPin').value = cloudCfg.pin || '';
+      document.getElementById('outChatState').value = buildChatStateString();
+      document.getElementById('gasScriptBox').value = GAS_SCRIPT_SOURCE;
+      if (cloudCfg.lastSync) {
+        document.getElementById('cloudStatusMsg').textContent = '✅ Ultima sincronizzazione Cloud: ' + cloudCfg.lastSync;
+      }
+      document.getElementById('cloudModal').classList.add('open');
+    }
+
+    async function saveAndSyncCloud(extraUnitPayload = null) {
+      const url = document.getElementById('inpGasUrl').value.trim();
+      const pin = document.getElementById('inpGasPin').value.trim();
+      const msg = document.getElementById('cloudStatusMsg');
+      if (!url || !url.includes('/exec') || !pin) {
+        msg.textContent = '⚠️ Inserisci un URL Apps Script valido (che finisce con /exec) e un PIN personale.';
+        return;
+      }
+      cloudCfg.url = url;
+      cloudCfg.pin = pin;
+      saveLocal();
+
+      const dot = document.getElementById('cloudDot');
+      dot.className = 'cloud-dot syncing';
+      msg.textContent = '⏳ Sincronizzazione con il tuo Foglio Google in corso...';
+
+      try {
+        // 1. Pull per unire eventuali progressi fatti sull'altro dispositivo
+        const pullRes = await fetch(`${url}?action=pull&pin=${encodeURIComponent(pin)}`, { method: 'GET', redirect: 'follow' });
+        const pullJson = await pullRes.json();
+        if (pullJson && pullJson.ok) {
+          mergeRemoteState(pullJson.state, pullJson.catalog);
+        }
+
+        // 2. Push stato unificato (text/plain evita il blocco preflight CORS su Apps Script)
+        const info = computeStreakInfo();
+        const payload = {
+          pin,
+          computedStreak: info.streak,
+          state,
+          uploadUnit: extraUnitPayload
+        };
+        const pushRes = await fetch(url, {
+          method: 'POST',
+          redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        const pushJson = await pushRes.json();
+        if (!pushJson || !pushJson.ok) {
+          throw new Error((pushJson && pushJson.error) || 'Risposta non valida');
+        }
+        if (pushJson.catalog) {
+          mergeRemoteState(null, pushJson.catalog);
+        }
+
+        cloudCfg.lastSync = new Date().toLocaleString('it-IT');
+        saveLocal();
+        renderRoadmap();
+        dot.className = 'cloud-dot ok';
+        msg.textContent = '✅ Sincronizzato con Google Drive (' + cloudCfg.lastSync + ')!';
+      } catch (err) {
+        dot.className = 'cloud-dot err';
+        msg.textContent = '❌ Errore di connessione al Foglio Google: verifica che il deployment sia impostato su "Chiunque" e finisca con /exec.';
+      }
+    }
+
+    async function pullFromCloudOnly() {
+      const url = document.getElementById('inpGasUrl').value.trim();
+      const pin = document.getElementById('inpGasPin').value.trim();
+      const msg = document.getElementById('cloudStatusMsg');
+      if (!url || !pin) {
+        msg.textContent = '⚠️ Inserisci URL /exec e PIN prima di scaricare.';
+        return;
+      }
+      cloudCfg.url = url;
+      cloudCfg.pin = pin;
+      msg.textContent = '⏳ Lettura dal Foglio Google...';
+      try {
+        const res = await fetch(`${url}?action=pull&pin=${encodeURIComponent(pin)}`, { method: 'GET', redirect: 'follow' });
+        const data = await res.json();
+        if (!data || !data.ok) throw new Error('Errore');
+        mergeRemoteState(data.state, data.catalog);
+        cloudCfg.lastSync = new Date().toLocaleString('it-IT');
+        saveLocal();
+        renderRoadmap();
+        msg.textContent = '✅ Progressi e Unità aggiornati dal Foglio Google!';
+      } catch (e) {
+        msg.textContent = '❌ Impossibile scaricare dal Cloud. Controlla URL e permessi Apps Script.';
+      }
+    }
+
+    async function pushToCloudSilent() {
+      if (!cloudCfg.url || !cloudCfg.pin) return;
+      try {
+        const info = computeStreakInfo();
+        await fetch(cloudCfg.url, {
+          method: 'POST',
+          redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ pin: cloudCfg.pin, computedStreak: info.streak, state })
+        });
+        cloudCfg.lastSync = new Date().toLocaleString('it-IT');
+        saveLocal();
+      } catch (e) {}
+    }
+
+    function copyTextField(id, toastMsg) {
+      sfxTap();
+      const el = document.getElementById(id);
+      navigator.clipboard.writeText(el.value).then(() => alert(toastMsg)).catch(() => {
+        el.select();
+        document.execCommand('copy');
+        alert(toastMsg);
+      });
+    }
+
+    function exportBackupCode() {
+      sfxTap();
+      const code = 'OII-V2-' + btoa(unescape(encodeURIComponent(JSON.stringify(state))));
+      const box = document.getElementById('ioBackupCode');
+      box.value = code;
+      copyTextField('ioBackupCode', 'Codice di backup generato e copiato!');
+    }
+
+    function importBackupCode() {
+      sfxTap();
+      const raw = document.getElementById('ioBackupCode').value.trim();
+      if (!raw.startsWith('OII-V2-')) {
+        alert('Inserisci un codice valido che inizia con OII-V2-');
+        return;
+      }
+      try {
+        const decoded = JSON.parse(decodeURIComponent(escape(atob(raw.slice(7)))));
+        mergeRemoteState(decoded, null);
+        saveLocal();
+        renderRoadmap();
+        alert('Progressi ripristinati con successo!');
+      } catch (e) {
+        alert('Codice di backup danneggiato o non valido.');
+      }
+    }
+
+    function importUnitPackage() {
+      sfxTap();
+      const raw = document.getElementById('inpUnitJson').value.trim();
+      if (!raw) return;
+      try {
+        const pkg = JSON.parse(raw);
+        const lessonsObj = pkg.lessons || pkg;
+        state.customUnits = Object.assign({}, state.customUnits || {}, lessonsObj);
+        saveLocal();
+        renderRoadmap();
+        document.getElementById('inpUnitJson').value = '';
+        if (cloudCfg.url && cloudCfg.pin && pkg.unitId && pkg.lessons) {
+          saveAndSyncCloud(pkg);
+        }
+        alert('Nuova Unità sbloccata sulla mappa!');
+      } catch (e) {
+        alert('Formato JSON non valido. Assicurati di incollare il blocco completo.');
+      }
+    }
+
+    // =========================================================================
+    // PWA INSTALLATION, SERVICE WORKER & FULLSCREEN HANDLERS
+    // =========================================================================
+    let deferredInstallPrompt = null;
+
+    function isRunningStandalone() {
+      return window.matchMedia('(display-mode: standalone)').matches ||
+             window.matchMedia('(display-mode: fullscreen)').matches ||
+             window.navigator.standalone === true;
+    }
+
+    function setupPwaFeatures() {
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+
+      const fsBtn = document.getElementById('btnFullscreen');
+      if (document.fullscreenEnabled && !isRunningStandalone()) {
+        fsBtn.style.display = 'inline-flex';
+        fsBtn.addEventListener('click', () => {
+          sfxTap();
+          if (!document.fullscreenElement) {
+            document.documentElement.requestFullscreen().catch(() => {});
+          } else {
+            document.exitFullscreen().catch(() => {});
+          }
+        });
+      }
+
+      const topInstall = document.getElementById('btnInstallTop');
+      const banner = document.getElementById('pwaBanner');
+      const bannerBtn = document.getElementById('btnInstallBanner');
+
+      const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+      if (!isRunningStandalone() && isIos) {
+        topInstall.style.display = 'inline-flex';
+        banner.style.display = 'flex';
+      }
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        if (!isRunningStandalone()) {
+          topInstall.style.display = 'inline-flex';
+          banner.style.display = 'flex';
+        }
+      });
+
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        topInstall.style.display = 'none';
+        banner.style.display = 'none';
+      });
+
+      async function triggerInstallHelp() {
+        sfxTap();
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          await deferredInstallPrompt.userChoice;
+          deferredInstallPrompt = null;
+          return;
+        }
+        showInfoModal(
+          '📲 Installa OII Quest a tutto schermo',
+          `<div class="status-note" style="margin-top:0;">
+             <strong>📱 Su iPhone / iPad (Safari):</strong><br>
+             Tocca l'icona <strong>Condividi ⬆️</strong> nella barra di Safari e scegli <strong>Aggiungi alla schermata Home</strong>.
+           </div>
+           <div class="status-note">
+             <strong>🤖 Su Android (Chrome):</strong><br>
+             Tocca il menu <strong>⋮</strong> in alto a destra e scegli <strong>Installa app</strong> (o <em>Aggiungi a schermata Home</em>).
+           </div>
+           <div class="status-note">
+             <strong>💻 Su PC / Mac (Chrome o Edge):</strong><br>
+             Clicca sull'icona di installazione <strong>⊕ / 🖥️</strong> a destra nella barra degli indirizzi.
+           </div>`
+        );
+      }
+
+      topInstall.addEventListener('click', triggerInstallHelp);
+      bannerBtn.addEventListener('click', triggerInstallHelp);
+    }
+
+    // =========================================================================
+    // EVENT LISTENERS & KEYBOARD SHORTCUTS
+    // =========================================================================
+    document.getElementById('btnStreak').addEventListener('click', openStreakModal);
+    document.getElementById('btnCloud').addEventListener('click', openCloudModal);
+    document.getElementById('btnSound').addEventListener('click', () => {
+      state.sound = !state.sound;
+      saveLocal();
+      if (state.sound) sfxTap();
+    });
+    document.getElementById('btnStartReview').addEventListener('click', () => {
+      sfxTap();
+      startQuiz(null, true);
+    });
+    document.getElementById('btnQuitQuiz').addEventListener('click', () => {
+      sfxTap();
+      quiz = null;
+      document.getElementById('quizScreen').classList.remove('active');
+    });
+    document.getElementById('btnQuizAction').addEventListener('click', () => {
+      if (!quiz) return;
+      if (quiz.phase === 'answering') checkCurrentAnswer();
+      else advanceQuiz();
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (!quiz) return;
+      if (document.querySelector('.modal-backdrop.open')) return;
+      const q = quiz.queue[quiz.idx].q;
+      if (quiz.phase === 'answering' && q.type === 'choice') {
+        if (['1', '2', '3', '4'].includes(e.key)) {
+          const idx = Number(e.key) - 1;
+          if (idx < q.options.length) selectOption(idx);
+        }
+      }
+      if (e.key === 'Enter') {
+        const btn = document.getElementById('btnQuizAction');
+        if (btn && !btn.disabled) {
+          e.preventDefault();
+          btn.click();
+        }
+      }
+    });
+
+    // Bootstrap
+    loadLocal();
+    renderRoadmap();
+    setupPwaFeatures();
+    if (cloudCfg.url && cloudCfg.pin) {
+      fetch(`${cloudCfg.url}?action=pull&pin=${encodeURIComponent(cloudCfg.pin)}`, { method: 'GET', redirect: 'follow' })
+        .then((r) => r.json())
+        .then((d) => {
+          if (d && d.ok) {
+            mergeRemoteState(d.state, d.catalog);
+            saveLocal();
+            renderRoadmap();
+          }
+        })
+        .catch(() => {});
+    }
+  </script>
+</body>
+</html>
